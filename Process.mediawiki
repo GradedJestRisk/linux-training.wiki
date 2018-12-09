@@ -1,0 +1,12 @@
+
+= Process =
+
+==Start==
+Background/Foreground:
+* start process in background <code> <COMMAND> & </code>
+* bring process in foreground <code> fg <PROCESS_ID> </code>
+
+Ignore signals:
+* make a process ignore SIGHUP signal <code> nohup <COMMAND> </code>
+* make a process ignore SIGHUP signal, and allow logout (redirect input to NULL, output and error to separate files) <code> nohup <COMMAND> > <OUTPUT_FILE> 2> <ERROR_FILE> < /dev/null  </code>
+* make a process ignore SIGHUP signal, and allow logout (redirect input, output, error to NULL) <code> nohup <COMMAND> >/dev/null 2>&1 </code>
