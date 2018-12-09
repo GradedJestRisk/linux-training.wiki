@@ -1,0 +1,30 @@
+
+= Resource management =
+==processes==
+List processes running in background :<code> jobs </code>
+
+View process tree of an user
+<pre>
+pstree -u <USER>
+(..)
+init─┬─atd
+     ├─console-kit-dae───63*[{console-kit-da}]
+     ├─crond
+(..)
+</pre>
+
+
+==load average==
+Show load average for 1, 5, 15 minutes.
+<pre>
+uptime
+11:00:02 up 104 days, 23:08,  7 users,  load average: 1.01, 1.05, 0.66
+</pre>
+
+Get load average each minute: <code> while sleep 60; do uptime; done; </code>
+
+==IO==
+Handful:
+* IO wait (wa) given by vmstat: time spent by CPU waiting for IO
+* get all processes waiting for IO<code> watch -n 1 "(ps aux | awk '\$8 ~ /D/  { print \$0 }')" </code>
+* get IO wait for last 5 secondes <code> sar 5 | awk '/all|iowait/{print $7}'  </code>
