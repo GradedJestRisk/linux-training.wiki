@@ -1,4 +1,3 @@
-= General =
 RTFM : <code> man COMMAND_NAME </code> <br>
 {|
 ! Need !! Syntax 
