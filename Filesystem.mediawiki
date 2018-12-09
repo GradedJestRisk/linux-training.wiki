@@ -1,4 +1,22 @@
-= Filesystem =
+== Overview ==
+
+{|
+! Need !! Syntax 
+|-
+| Change owner || <code> chown OWNER FILE </code> || 
+|-
+| Soft link || <code> ln -s TARGET LINK_NAME </code> || 
+|-
+| Create folder || <code> mkdir FOLDER_NAME </code> || 
+|-
+| Delete file || <code> rm FILE_NAME </code> || 
+|-
+| Delete folder || <code> rmdir FOLDER_NAME </code> || 
+|-
+| Delete folder and contained files || <code> rm -rf HEAD_FOLDER_NAME </code> || 
+|-
+| Find file by name || <code> find STARTING_PATH -name FILTER </code> || 
+|}
 
 == Structure ==
 
