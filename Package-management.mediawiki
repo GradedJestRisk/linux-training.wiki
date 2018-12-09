@@ -1,0 +1,31 @@
+= snap =
+
+{|
+|+ Commands
+! Goal !! Command !!
+|-
+| look for eclipse || snap find eclipse || 
+|-
+| install eclipse || snap install eclipse || 
+|-
+| run eclipse || eclipse || 
+|-
+| display all snaps || snap list || 
+|-
+| switch to eclipse beta channel || snap refresh eclipse --beta || 
+|}
+
+= SDKMAN!=
+SDK installer for Linux
+==General==
+Config file is <code> ~/.sdkman/etc/config  </code><br/>
+Help <code> sdk help  </code><br/>
+==Commands==
+Install latest <code> sdk install <SDK> <code><br/>
+Install version <code> sdk install <SDK> <VER> <code><br/>
+List all versions <code> sdk list <SDK> <code><br/>
+Use temporarily a version <code> sdk use <SDK> <VER> <code><br/>
+Use version <code> sdk default <SDK> <VER> <code><br/>
+Show version used <code> sdk current <code><br/>
+Check for upgrade <code> sdk upgrade <code><br/>
+Remove  <code> sdk remove <SDK> <code><br/>
