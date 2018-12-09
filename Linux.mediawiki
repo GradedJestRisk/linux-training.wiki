@@ -101,68 +101,7 @@ Identify the binary location of a command <br/>
 
 All commands in <code>~/.bash_profile</code> are executed at logon (in Ubuntu, use <code>’~/.profile`</code>) <br/>
 To get the full list, use <code> echo exit | strace bash -li |& less | grep '^open' </code> <br/>
-= Files =
 
-== Filesystem ==
-[http://www.pathname.com/fhs/ Reference]
-
-{|
-|+ Special
-! Need !! Syntax 
-|-
-| Root || <code> / </code> || 
-|-
-| Current || <code> . </code> || 
-|-
-| Parent || <code> .. </code> || 
-|-
-| Home || <code> ~ </code> || 
-|-
-|}
-
-{|
-|+ Wide-used
-! Find !! Place
-|-
-| User data || <code> /home/USER_NAME </code> || 
-|-
-| User mounts || <code> /media/USER_NAME </code> || 
-|-
-| Non-standard application || <code> /usr/local/bin </code> || 
-|-
-| Temporary data || <code> /tmp </code> || 
-|-
-|}
-
-Get disk usage: <code>df</code>
-
-== Show file ==
-
-Show all: <code>more</code>
-
-Show tail/head: <code>tail</code> <code>head</code>
-
-== Convert==
-<code> iconv -f "windows-1252" -t "UTF-8" import.csv | sponge import.csv </code>
-
-= Install =
-
-== snaps ==
-
-{|
-|+ Commands
-! Goal !! Command !!
-|-
-| look for eclipse || snap find eclipse || 
-|-
-| install eclipse || snap install eclipse || 
-|-
-| run eclipse || eclipse || 
-|-
-| display all snaps || snap list || 
-|-
-| switch to eclipse beta channel || snap refresh eclipse --beta || 
-|}
 
 = Process =
 
