@@ -24,11 +24,13 @@ Help <code> sdk help  </code><br/>
 
 ==Commands==
 Overview:
-* install latest <code> sdk install <SDK_NAME> </code><br/>
-* install version <code> sdk install <SDK_NAME> <VERSION_NUMBER> </code><br/>
-* list all versions <code> sdk list <SDK_NAME> </code><br/>
-* use temporarily a version <code> sdk use <SDK_NAME> <VERSION_NUMBER> </code><br/>
-* use version <code> sdk default <SDK_NAME> <VERSION_NUMBER> </code><br/>
-* show version used <code> sdk current <SDK_NAME> </code><br/>
-* check for upgrade <code> sdk upgrade <SDK_NAME> <.code><br/>
-* remove <code> sdk remove <SDK_NAME> </code><br/>
+* install: 
+  * latest version <code> sdk install <SDK_NAME> </code>
+  * previous version <code> sdk install <SDK_NAME> <VERSION_NUMBER> </code>
+* list all versions <code> sdk list <SDK_NAME> </code>
+* use: 
+ * temporarily a version <code> sdk use <SDK_NAME> <VERSION_NUMBER> </code>
+ * a version <code> sdk default <SDK_NAME> <VERSION_NUMBER> </code>
+* show version used <code> sdk current <SDK_NAME> </code>
+* check for upgrade <code> sdk upgrade <SDK_NAME> <.code>
+* remove <code> sdk remove <SDK_NAME> </code>
