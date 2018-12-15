@@ -83,4 +83,5 @@ Identify the binary location of a command <br/>
 User initialization scripts:
 * main : <code>~/.bash_profile</code> 
 * main in Ubuntu: <code>’~/.profile`</code>
+* system-wide environment variables <code> /etc/environment </code>
 * all: <code> echo exit | strace bash -li |& less | grep '^open' </code> <br/>
