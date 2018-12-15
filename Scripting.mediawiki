@@ -1,8 +1,7 @@
-
-= Scripting =
-Using bash..
-[https://google.github.io/styleguide/shell.xml Google Bash coding conventions]
-[http://www.tldp.org/LDP/abs/html/ Bash advanced Guide]
+= Overview =
+Using bash: 
+* [https://google.github.io/styleguide/shell.xml Google Bash coding conventions]
+* [http://www.tldp.org/LDP/abs/html/ Bash advanced Guide]
 
 ==Hello, world !==
 Create source file helloworld.sh
