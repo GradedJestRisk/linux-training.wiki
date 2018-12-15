@@ -1,13 +1,14 @@
+=Overview=
 RTFM : <code> man COMMAND_NAME </code> <br>
-== Startup ==
+= Startup =
 All mount element in <code>/etc/fstab</code> are mounted on startup (except those with noauto option).
 
-== Terminal ==
+= Terminal =
 Get default terminal (look for *) <br/>
 <code> sudo update-alternatives --config x-terminal-emulator </code> <br/>
 Default config file is <code> ~/.bashrc </code>, loaded at terminal start </br>
 
-===Aliases===
+==Aliases==
 Overview
 * list <code>alias</code>
 * add <code>alias ALIAS_NAME='COMMAND'</code>
@@ -25,13 +26,8 @@ Sample: list
 Gives
 <code>alias ls='ls -lFh --color=always | awk '\''{print $5,$6,$7,$8,$9}'\'' | column -t'</code><br/>
 
-= Folder =
-Overview:
-* list last 5 modified files <code>ls -ltr | tail -5</code>
-* get total size of files in directory matchin pattern <code>  du -csh *temp* | tail -1 | cut -f 1 </code>
 
-
-=== Command prompt===
+== Command prompt==
 Alter PS1 variable in  <code> .bashrc  </code> <br/>
 <code> PS1='\u \w $ '</code> => <code>USER_NAME WORKING_DIRECTORY $ </code>
 
@@ -72,12 +68,19 @@ set_bash_prompt(){
 PROMPT_COMMAND=set_bash_prompt
 </pre>
 
-== Processes ==
+
+= Folder =
+Overview:
+* list last 5 modified files <code>ls -ltr | tail -5</code>
+* get total size of files in directory matchin pattern <code>  du -csh *temp* | tail -1 | cut -f 1 </code>
+
+
+= Processes =
 Identify the binary location of a command <br/>
 <code>which COMMAND_NAME</code> <br/>
 
-== Logon ==
-
-All commands in <code>~/.bash_profile</code> are executed at logon (in Ubuntu, use <code>’~/.profile`</code>) <br/>
-To get the full list, use <code> echo exit | strace bash -li |& less | grep '^open' </code> <br/>
-
+= Logon =
+User initialization scripts:
+* main : <code>~/.bash_profile</code> 
+* main in Ubuntu: <code>’~/.profile`</code>
+* all: <code> echo exit | strace bash -li |& less | grep '^open' </code> <br/>
