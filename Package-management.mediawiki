@@ -24,10 +24,10 @@ Help <code> sdk help  </code><br/>
 
 ==Commands==
 Overview:
+* check available versions  <code> sdk list <SDK_NAME> </code>
 * install: 
 ** latest version <code> sdk install <SDK_NAME> </code>
 ** previous version <code> sdk install <SDK_NAME> <VERSION_NUMBER> </code>
-* list all versions <code> sdk list <SDK_NAME> </code>
 * use: 
 ** temporarily a version <code> sdk use <SDK_NAME> <VERSION_NUMBER> </code>
 ** a version <code> sdk default <SDK_NAME> <VERSION_NUMBER> </code>
