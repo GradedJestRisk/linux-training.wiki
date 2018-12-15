@@ -17,15 +17,18 @@
 
 = SDKMAN!=
 SDK installer for Linux
+
 ==General==
 Config file is <code> ~/.sdkman/etc/config  </code><br/>
 Help <code> sdk help  </code><br/>
+
 ==Commands==
-Install latest <code> sdk install <SDK> <code><br/>
-Install version <code> sdk install <SDK> <VER> <code><br/>
-List all versions <code> sdk list <SDK> <code><br/>
-Use temporarily a version <code> sdk use <SDK> <VER> <code><br/>
-Use version <code> sdk default <SDK> <VER> <code><br/>
-Show version used <code> sdk current <code><br/>
-Check for upgrade <code> sdk upgrade <code><br/>
-Remove  <code> sdk remove <SDK> <code><br/>
+Overview:
+* install latest <code> sdk install <SDK_NAME> <code><br/>
+* install version <code> sdk install <SDK_NAME> <VERSION_NUMBER> <code><br/>
+* list all versions <code> sdk list <SDK_NAME> <code><br/>
+* use temporarily a version <code> sdk use <SDK_NAME> <VERSION_NUMBER> <code><br/>
+* use version <code> sdk default <SDK_NAME> <VERSION_NUMBER> <code><br/>
+* show version used <code> sdk current <SDK_NAME> <code><br/>
+* check for upgrade <code> sdk upgrade <SDK_NAME> <code><br/>
+* remove <code> sdk remove <SDK_NAME> <code><br/>
