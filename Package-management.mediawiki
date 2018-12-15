@@ -1,5 +1,5 @@
 = snap =
-
+Package manager 
 {|
 |+ Commands
 ! Goal !! Command !!
@@ -8,7 +8,7 @@
 |-
 | install eclipse || snap install eclipse || 
 |-
-| run eclipse || eclipse || 
+| run eclipse || snap run eclipse || 
 |-
 | display all snaps || snap list || 
 |-
@@ -16,7 +16,7 @@
 |}
 
 = SDKMAN!=
-SDK installer for Linux
+SDK installer 
 
 ==General==
 Config file is <code> ~/.sdkman/etc/config  </code><br/>
