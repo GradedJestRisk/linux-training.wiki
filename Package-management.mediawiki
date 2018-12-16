@@ -1,11 +1,12 @@
+
 =aptitude=
+
 Overview:
 * fetch:   <code> apt-get update </code>
 * check if installed <code> apt -qq list <APPLICATION_NAME> </code>, you will get <code>[installed]</code> if installed
 * install: <code> apt-get install <APPLICATION_NAME> </code>
-* remove : <code> apt-get remove <APPLICATION_NAME> </code>
-
-
+* remove application : <code> apt-get remove <APPLICATION_NAME> </code>
+* remove application and configuration files: <code> apt-get remove <APPLICATION_NAME> </code>
 
 = snap =
 Package manager 
