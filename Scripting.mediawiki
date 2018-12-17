@@ -30,7 +30,7 @@ main_function
 |- 
 | Assign variable || <code> variable_name=Foo  </code> || 
 |-
-| Use variable ||  <code> printf "variable_name is $variable_name  </code> || <code> variable_name is Foo  </code>
+| Use variable ||  <code> echo value of variable_name is $variable_name  </code> || <code> value of variable_name is Foo  </code>
 |}
 
 = Strings =
