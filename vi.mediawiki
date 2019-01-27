@@ -1,4 +1,6 @@
 =General=
+[http://vim.wikia.com/wiki/ Wiki]
+Configuration file: <code> ~/.vimrc </code>
 
 =Display=
 Overview
@@ -6,3 +8,11 @@ Overview
 * hide special character <code> :set nolist </code>
 * show line number <code> :set number </code>
 * hide line number <code> :set nolist </code>
+
+==Spaces / Tabs==
+Overview:
+* use spaces insted of tabs 
+** existing code  <code> : retab </code>
+** new code <code> :set expandtab </code>
+* set tab length <code> :set tabstop=3 </code>
+* set tab length ?? <code> :set shiftwidth=3 </code>
