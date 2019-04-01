@@ -16,4 +16,4 @@ eg:
 <code> grep <REGEXP> <FILE> <OPTIONS> </code>
 
 Eg:
-* list all lines which contains hello in a file, including line number <code> grep hello HelloWorld.sh -n </code> 
+* list all lines which contains hello in a file, including line number: <code> grep hello HelloWorld.sh -n </code> 
