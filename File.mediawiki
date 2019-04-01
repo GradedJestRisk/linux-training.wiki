@@ -13,6 +13,7 @@ eg:
 * name extension: <code> find /usr -name "*.sh" </code> 
 
 == file content ==
-<code> grep <PATTERN> <FILE> </code>
-eg:
-* <code> grep hello HelloWorld.sh </code> 
+<code> grep <REGEXP> <FILE> <OPTIONS> </code>
+
+Eg:
+* list all lines which contains hello in a file, including line number <code> grep hello HelloWorld.sh -n </code> 
