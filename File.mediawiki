@@ -17,9 +17,9 @@ eg:
 
 == file content ==
 <code> grep <REGEXP> <FILE> <OPTIONS> </code>
-
 Eg:
 * list all lines which contains hello in a file, including line number: <code> grep hello HelloWorld.sh -n </code> 
+* chain with copying matching files <code> grep -l "foo" *.log | xargs cp -t ../files_containing_foo </code>
 
 
 = Other =
