@@ -11,6 +11,7 @@ List:
 <code> find <LOCATION> <CRITERIA> <VALUE> </code>
 eg:
 * name: <code> find /usr -name home </code> 
+* name (rejecting permission errors): <code> find / -name home 2>/dev/null </code> 
 * name extension: <code> find /usr -name "*.sh" </code> 
 * name extension (case-insensitive): <code> find /usr -iname "*.sh" </code> 
 * execute command on result (here, copy to /result) <code> find /usr -iname "*.sh -exec cp {} /result \ </code>
@@ -20,6 +21,7 @@ eg:
 Eg:
 * list all lines which contains hello in a file, including line number: <code> grep hello HelloWorld.sh -n </code> 
 * chain with copying matching files <code> grep -l "foo" *.log | xargs cp -t ../files_containing_foo </code>
+* show context (lines before and after): -C
 
 
 = Other =
