@@ -25,5 +25,5 @@ Eg:
 = Other =
 eg:
 * remove duplicates: <code> (..) | uniq e </code> 
-* <code> find . -name  '<FILENAME_PATTERN>l' -exec grep -l "<FILE_CONTENT_PATERN>" {} \; | xargs cp -t <TARGET_FOLDER> </code>
+* <code> find . -name  '<FILENAME_PATTERN>l' -exec grep -l <FILE_CONTENT_PATERN> {} \; | xargs cp -t <TARGET_FOLDER> </code>
 * search for file content +  copying matching files <code> grep -l "foo" *.log | xargs cp -t ../files_containing_foo </code>
