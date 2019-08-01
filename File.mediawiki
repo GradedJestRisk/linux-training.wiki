@@ -20,10 +20,10 @@ eg:
 <code> grep <REGEXP> <FILE> <OPTIONS> </code>
 Eg:
 * list all lines which contains hello in a file, including line number: <code> grep hello HelloWorld.sh -n </code> 
-* chain with copying matching files <code> grep -l "foo" *.log | xargs cp -t ../files_containing_foo </code>
 * show context (lines before and after): -C
-
 
 = Other =
 eg:
 * remove duplicates: <code> (..) | uniq e </code> 
+* <code> find . -name  '<FILENAME_PATTERN>l' -exec grep -l "<FILE_CONTENT_PATERN>" {} \; | xargs cp -t <TARGET_FOLDER> </code>
+* search for file content +  copying matching files <code> grep -l "foo" *.log | xargs cp -t ../files_containing_foo </code>
