@@ -3,7 +3,7 @@ Using bash:
 * [https://google.github.io/styleguide/shell.xml Google Bash coding conventions]
 * [http://www.tldp.org/LDP/abs/html/ Bash advanced Guide]
 
-=Hello, world !=
+= Hello, world ! =
 Create source file helloworld.sh
 <pre>
 #!/bin/bash
@@ -58,6 +58,14 @@ fi </pre>
 |-
 | Infinite loop || while true; do foo; sleep 2; done
 |}
+== operators ==
+List:
+* -eq : is equal to
+* -ne : is not equal to
+* -gt : is greater than
+* -ge : is greater than or equal to
+* -lt : is less than
+* -le : is less than or equal to
 
 = File descriptors =
 {|
