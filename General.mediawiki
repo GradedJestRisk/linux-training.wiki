@@ -1,5 +1,12 @@
-=Overview=
+= Overview =
 RTFM : <code> man COMMAND_NAME </code> <br>
+
+= Versions, etc.. =
+List:
+* kernel: <code> uname -r </code>
+* distribution: <code> lsb_release -a </code>
+
+
 = Startup =
 All mount element in <code>/etc/fstab</code> are mounted on startup (except those with noauto option).
 
