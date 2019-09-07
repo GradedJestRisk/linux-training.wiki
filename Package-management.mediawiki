@@ -1,12 +1,22 @@
 
-=aptitude=
+= apt (A Package Tool) =
 
-Overview:
+== Overview ==
+List:
 * fetch:   <code> apt-get update </code>
-* check if installed <code> apt -qq list <APPLICATION_NAME> </code>, you will get <code>[installed]</code> if installed
+* check installed version <code> apt-get policy <APPLICATION_NAME> </code>
 * install: <code> apt-get install <APPLICATION_NAME> </code>
 * remove application : <code> apt-get remove <APPLICATION_NAME> </code>
 * remove application and configuration files: <code> apt-get remove <APPLICATION_NAME> </code>
+
+== PPA (personal package archive)==
+List:
+* [ https://launchpad.net/ get PPA description ]
+* add (update afterwards): <code> sudo add-apt-repository ppa:<USER_NAME>:<PACKAGE_NAME></code> 
+
+== GUI ===
+Use synaptic <code> sudo apt-get synaptic </code>
+
 
 = snap =
 Package manager 
