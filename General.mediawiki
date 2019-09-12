@@ -5,6 +5,7 @@ RTFM : <code> man COMMAND_NAME </code> <br>
 List:
 * kernel: <code> uname -r </code>
 * distribution: <code> lsb_release -a </code>
+* file manager <code> xdg-mime query default inode/directory </code>
 
 
 = Startup =
