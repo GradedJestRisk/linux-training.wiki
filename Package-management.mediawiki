@@ -20,6 +20,7 @@ Use synaptic <code> sudo apt-get synaptic </code>
 
 = snap =
 Package manager 
+Install:  <code> sudo apt install snapd </code>
 {|
 |+ Commands
 ! Goal !! Command !!
