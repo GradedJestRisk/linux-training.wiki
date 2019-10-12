@@ -1,4 +1,3 @@
-
 = apt (A Package Tool) =
 
 == Overview ==
@@ -9,16 +8,16 @@ List:
 * remove application : <code> apt-get remove <APPLICATION_NAME> </code>
 * remove application and configuration files: <code> apt-get remove <APPLICATION_NAME> </code>
 
-== PPA (personal package archive)==
+== PPA (personal package archive) ==
 List:
 * [ https://launchpad.net/ get PPA description ]
 * add (update afterwards): <code> sudo add-apt-repository ppa:<USER_NAME>:<PACKAGE_NAME></code> 
 
-== GUI ===
+== GUI ==
 Use synaptic <code> sudo apt-get synaptic </code>
 
-
 = snap =
+
 Package manager 
 Install:  <code> sudo apt install snapd </code>
 {|
@@ -37,7 +36,14 @@ Install:  <code> sudo apt install snapd </code>
 |}
 
 = SDKMAN!=
-SDK installer 
+SDK installer, eg. for Java <SDK_NAME> is 
+
+== Install ==
+Steps from [https://sdkman.io/install  official site]:
+* bootstrap install <code> curl -s "https://get.sdkman.io" | bash </code>
+* get new environment <code> source "/home/<USER>/.sdkman/bin/sdkman-init.sh" </code>
+* check version <code> sdk version </code>
+
 
 ==General==
 Config file is <code> ~/.sdkman/etc/config  </code><br/>
