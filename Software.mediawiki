@@ -1,6 +1,15 @@
 = Security =
-List:
-* [https://keepassxc.org/quickstart/ KeePass (Windows port) ] 
+== Password safe ==
+=== KeePass ===
+[https://keepassxc.org/quickstart/ Windows port] 
+Install with browser integration:
+* install server <code> sudo snap install keepassxc </code>
+* start it and open a database
+* enable client connection in Tools / Settings/ Browser integration
+* [https://raw.githubusercontent.com/keepassxreboot/keepassxc/master/utils/keepassxc-snap-helper.sh download] and execute the helper script
+* [https://addons.mozilla.org/en-US/firefox/addon/keepassxc-browser/ install web client plugin]
+* look for plugin on upper-right corner et connect to server
+
 
 = Hardware =
 
