@@ -8,7 +8,7 @@
 
 ===== FS =====
 [https://askubuntu.com/questions/299083/how-to-backup-and-restore-firefox-bookmarks-from-command-line Overview from SO]:
-* Open Bookmark explorer (Ctrl Shift O / Open all Bookmarks)
+* Open the Libraty (Bookmark explorer => Ctrl Shift O // Bookmark /Open all Bookmarks)
 * Import and Backup / Backup
 * it generate a .json (containing human-readable) file <code>, what follow is a Github entry {"guid":"7JgXRzEXXRHL","title":"GitHub","index":2,"dateAdded":1570890131829000,"lastModified":1570890140371000,"id":38,"typeCode":1,"iconuri":"https://github.com/fluidicon.png","type":"text/x-moz-place","uri":"https://github.com/login"}]} </code>
 
