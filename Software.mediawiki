@@ -1,2 +1,9 @@
-Ports of Windows software:
-* [https://keepassxc.org/quickstart/ KeePass ]
+= Security =
+List:
+* [https://keepassxc.org/quickstart/ KeePass (Windows port) ] 
+
+= Hardware =
+
+== Logitech ==
+List:
+* [https://doc.ubuntu-fr.org/solaar handle unifying receiver for mouse]
