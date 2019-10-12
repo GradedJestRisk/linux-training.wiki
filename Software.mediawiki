@@ -5,6 +5,11 @@
 === Manage bookmark ===
 
 ==== From CLI ====
+
+===== FS =====
+[ https://askubuntu.com/questions/299083/how-to-backup-and-restore-firefox-bookmarks-from-command-line Overview from SO]
+
+===== sqlite =====
 [ https://askubuntu.com/questions/299083/how-to-backup-and-restore-firefox-bookmarks-from-command-line Overview from SO]
 * install Sqlite <code> apt-get install sqlite3 </code>
 * locate your profile bookmark file (places.sqlite) <code> find ~/.mozilla -name places.sqlite </code>
