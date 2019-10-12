@@ -1,9 +1,26 @@
+= Web =
+
+== Firefox ==
+
+=== Manage bookmark ===
+
+==== From CLI =====
+[ https://askubuntu.com/questions/299083/how-to-backup-and-restore-firefox-bookmarks-from-command-line Overview from SO]
+* install Sqlite <code> apt-get install sqlite3 </code>
+* locate your profile bookmark file (places.sqlite) <code> find ~/.mozilla -name places.sqlite </code>
+* shutdown Firefox
+* export <code> sqlite3 <BOOKMARK_PATH> ".backup <EXPORT_PATH>" </code>
+* import <code> sqlite3 <BOOKMARK_FILE> ".restore /path/to/backup/file" </code>
+
+
 = Security =
+
 == Password safe ==
+
 === KeePass ===
 [https://keepassxc.org/quickstart/ Windows port] 
 Install with browser integration:
-* install server <code> sudo snap install keepassxc </code>
+* install server with snap (native packages are outdated) <code> sudo snap install keepassxc </code>
 * start it and open a database
 * enable client connection in Tools / Settings/ Browser integration
 * [https://raw.githubusercontent.com/keepassxreboot/keepassxc/master/utils/keepassxc-snap-helper.sh download] and execute the helper script
