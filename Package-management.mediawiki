@@ -2,7 +2,8 @@
 
 == Overview ==
 List:
-* fetch:   <code> apt-get update </code>
+* fetch all updates  <code> apt-get update </code>
+* search a package (in order to get the proper name) <code> apt-cache search <PACKAGE_PARTIAL_NAME> </code>
 * check installed version <code> apt-get policy <APPLICATION_NAME> </code>
 * install: <code> apt-get install <APPLICATION_NAME> </code>
 * remove application : <code> apt-get remove <APPLICATION_NAME> </code>
