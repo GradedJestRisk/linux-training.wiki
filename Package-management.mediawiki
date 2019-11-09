@@ -14,6 +14,9 @@ List:
 * [ https://launchpad.net/ get PPA description ]
 * add (update afterwards): <code> sudo add-apt-repository ppa:<USER_NAME>:<PACKAGE_NAME></code> 
 
+== enhanced CLI ==
+Aptitude <code> sudo apt-get install aptitude </code>
+
 == GUI ==
 Use synaptic <code> sudo apt-get synaptic </code>
 
