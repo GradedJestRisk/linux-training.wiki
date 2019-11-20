@@ -1,0 +1,8 @@
+= Install = 
+
+<code> sudo apt-get install zsh </code>
+
+== plugin ==
+List:
+* Oh my zsh : <code>$ sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)" </code>
+* [https://github.com/rupa/z/wiki cd]
