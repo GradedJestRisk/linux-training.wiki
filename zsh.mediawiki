@@ -6,3 +6,7 @@
 List:
 * Oh my zsh : <code>$ sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)" </code>
 * [https://github.com/rupa/z/wiki cd]
+
+= shortcuts =
+== oh my zsh==
+[https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet Cheatsheet]
