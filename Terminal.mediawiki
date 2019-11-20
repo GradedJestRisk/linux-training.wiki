@@ -8,6 +8,8 @@ List:
 = GNOME = 
 
 == shortcuts ==
+
+=== UI ===
 List:
 * enter (non -interactive) command: Alt F2
 * Switch window: Alt Tab
