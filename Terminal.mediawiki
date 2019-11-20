@@ -7,7 +7,15 @@ List:
 
 = GNOME = 
 
+== Settings == 
+
+List:
+* export <code> dconf dump / ><FILE_PATH> </code>
+* import <code> dconf load / <~<FILE_PATH> </code>
+
+
 == shortcuts ==
+[https://askubuntu.com/questions/26056/where-are-gnome-keyboard-shortcuts-stored Export them ?]
 
 === UI ===
 List:
