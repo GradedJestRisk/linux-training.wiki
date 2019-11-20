@@ -4,3 +4,20 @@ List:
 ** gnome:  <code> gnome-terminal </code>
 ** terminator: <code> terminator </code>
 ** XFCE: <code> xfce4-terminal </code>
+
+= GNOME = 
+
+== shortcuts ==
+List:
+* enter (non -interactive) command: Alt F2
+* Switch window: Alt Tab
+* Mouse (X clipboard):
+** copy: select
+** paste: middle button
+
+
+=== terminal ===
+List:
+* New terminal: Ctrl Alt T
+* New terminal tab: Ctrl Shift T
+* Change tab: Ctrl Shift PageUp/Down
