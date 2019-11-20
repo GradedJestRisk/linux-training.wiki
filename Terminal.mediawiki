@@ -13,6 +13,8 @@ List:
 * export <code> dconf dump / ><FILE_PATH> </code>
 * import <code> dconf load / <~<FILE_PATH> </code>
 
+Useful settings:
+* show full date on upper bar  <code> gsettings set org.gnome.desktop.interface clock-show-date true </code>
 
 == shortcuts ==
 [https://askubuntu.com/questions/26056/where-are-gnome-keyboard-shortcuts-stored Export them ?]
