@@ -1,0 +1,6 @@
+= Overview = 
+List:
+* get current terminal: <code> ps -p $(ps -p $$ -o ppid=) o args= </code>
+** gnome:  <code> gnome-terminal </code>
+** terminator: <code> terminator </code>
+** XFCE: <code> xfce4-terminal </code>
