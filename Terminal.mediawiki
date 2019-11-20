@@ -19,6 +19,10 @@ Useful settings:
 == shortcuts ==
 [https://askubuntu.com/questions/26056/where-are-gnome-keyboard-shortcuts-stored Export them ?]
 
+Useful:
+* take screenshot and copy to clipboard <code> gnome-screenshot -a -c </code>
+
+
 === UI ===
 List:
 * enter (non -interactive) command: Alt F2
