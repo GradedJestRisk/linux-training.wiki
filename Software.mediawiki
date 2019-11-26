@@ -3,7 +3,14 @@
 == Text ==
 Geany
 
+== Picture ==
+Image Magick:
+* create PDF from image : <code> convert <IMAGE> <PDF> </code>
+
+
 == PDF ==
+Install pdfjam: <code> sudo apt-get install texlive-extra-utils</code>
+
 Overview:
 * get format : <code> pdfinfo <FILE_NAME> </code>, you''l get <code> Page size: 1190.55 x 841.89 pts </code>
 * change format/orientation: <code> pdfjam --outfile <IN_FILE_NAME> --paper a4paper --landscape <OUT_FILE_NAME></code>
