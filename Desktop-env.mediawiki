@@ -1,0 +1,35 @@
+= General =
+List:
+* desktop environment: GNOME
+* graphical shell : Unity
+* communication protocol for display server : XWindow, Wayland
+* [https://en.wikipedia.org/wiki/Comparison_of_terminal_emulators terminal emulator] (emulates a video terminal): Xterm, terminal, ITerm (MacOS)
+* command-line interpreter (shell): bash, zsh
+
+= GNOME = 
+
+== Settings == 
+
+List:
+* export <code> dconf dump / ><FILE_PATH> </code>
+* import <code> dconf load / <~<FILE_PATH> </code>
+
+Useful settings:
+* show full date on upper bar  <code> gsettings set org.gnome.desktop.interface clock-show-date true </code>
+
+== shortcuts ==
+[https://askubuntu.com/questions/26056/where-are-gnome-keyboard-shortcuts-stored Export them ?]
+
+Useful:
+* take screenshot and copy to clipboard <code> gnome-screenshot -a -c </code>
+
+
+=== UI ===
+List:
+* enter (non -interactive) command: Alt F2
+* switch 
+** window: Alt Tab
+** windows instance Alt ² 
+* Mouse (X clipboard):
+** copy: select
+** paste: middle button
