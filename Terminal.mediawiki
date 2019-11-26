@@ -5,42 +5,75 @@ List:
 ** gnome:  <code> gnome-terminal </code>
 ** terminator: <code> terminator </code>
 ** XFCE: <code> xfce4-terminal </code>
+* set default terminal: <code> sudo update-alternatives --config x-terminal-emulator </code> 
 
 Terminals:
 * GNOME (default on Ubuntu)
 * Terminator
 
-= GNOME = 
+Default config file is <code> ~/.bashrc </code>, loaded at terminal start
 
-== Settings == 
+= Aliases =
+Overview
+* list <code>alias</code>
+* add <code>alias ALIAS_NAME='COMMAND'</code>
+* remove <code>unalias ALIAS_NAME</code>
+* run without alias <code> \command</code><br/>
 
-List:
-* export <code> dconf dump / ><FILE_PATH> </code>
-* import <code> dconf load / <~<FILE_PATH> </code>
+Sample: list
+* in list
+* directories blue and DIRECTORY_NAME/
+* readable size
+* print only file modification date and file name
+* aligned
 
-Useful settings:
-* show full date on upper bar  <code> gsettings set org.gnome.desktop.interface clock-show-date true </code>
-
-== shortcuts ==
-[https://askubuntu.com/questions/26056/where-are-gnome-keyboard-shortcuts-stored Export them ?]
-
-Useful:
-* take screenshot and copy to clipboard <code> gnome-screenshot -a -c </code>
-
-
-=== UI ===
-List:
-* enter (non -interactive) command: Alt F2
-* switch 
-** window: Alt Tab
-** windows instance Alt ² 
-* Mouse (X clipboard):
-** copy: select
-** paste: middle button
+<br>
+Gives
+<code>alias ls='ls -lFh --color=always | awk '\''{print $5,$6,$7,$8,$9}'\'' | column -t'</code><br/>
 
 
+= Command prompt =
+Alter PS1 variable in  <code> .bashrc  </code> <br/>
+<code> PS1='\u \w $ '</code> => <code>USER_NAME WORKING_DIRECTORY $ </code>
 
-=== terminal ===
+To format the prompt, use ASCII escape sequence <br/>
+{|
+|+ Use escape 
+! Open !! Body !! Close !!
+|-
+|  <code> \[ </code>  || <code> ESCAPE_SEQUENCE </code> || <code> \] </code>   ||
+|}
+
+Here's the codes <br/>
+{|
+|+ Escape sequence
+! Need !! Syntax !! Full (use around $foo) !!
+|-
+| red   || <code> \e[31m </code> || <code> \[\e[31m$foo\] </code> ||
+|- 
+| blue  || <code> \e[36m </code> || <code> \[\e[36m$foo\ </code> ||
+|- 
+| bold  || <code> \e[1m  </code> || <code> \[\e[1m$foo\ </code> ||
+|- 
+| reset || <code> \e[0m </code>  || <code> No use with $foo </code> ||
+|}
+
+Always add <code> \[\e[0m\] </code> at end of PS1
+
+[http://misc.flogisoft.com/bash/tip_colors_and_formatting Full list of escape codes]
+
+To get local-function feedback
+<code> PS1='$(FUNCTION_NAME) :'</code> 
+
+To dynamically return color-code
+<pre> 
+set_bash_prompt(){
+    PS1="[\w] $(COLORCODING_FUNCTION_NAME) \$ "
+}
+PROMPT_COMMAND=set_bash_prompt
+</pre>
+
+= shortcuts =
 List:
 * New terminal: Ctrl Alt T
 * New terminal tab: Ctrl Shift T
