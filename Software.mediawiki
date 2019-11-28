@@ -1,7 +1,9 @@
 = Documents =
 
 == Text ==
-Geany
+
+=== Geany ===
+[https://wiki.geany.org/howtos/sorted_keyboard_shortcuts Shortuts]
 
 == Picture ==
 Image Magick:
