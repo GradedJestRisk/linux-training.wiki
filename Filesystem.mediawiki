@@ -3,6 +3,8 @@
 {|
 ! Need !! Syntax 
 |-
+| Show (physical) location | <code> pwd -P </code> || 
+|-
 | Change owner || <code> chown OWNER FILE </code> || 
 |-
 | Soft link || <code> ln -s TARGET LINK_NAME </code> || 
