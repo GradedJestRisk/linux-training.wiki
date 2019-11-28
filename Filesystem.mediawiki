@@ -3,7 +3,7 @@
 {|
 ! Need !! Syntax 
 |-
-| Show (physical) location | <code> pwd -P </code> || 
+| Show (physical) location || <code> pwd -P </code> || 
 |-
 | Change owner || <code> chown OWNER FILE </code> || 
 |-
