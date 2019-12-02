@@ -77,7 +77,7 @@ PROMPT_COMMAND=set_bash_prompt
 List:
 * New terminal: Ctrl Alt T
 * New terminal tab: Ctrl Shift T
-* Change tab: Ctrl Shift PageUp/Down
+* Change tab: Ctrl PageUp/Down - Ctrl Shift PageUp/Down
 
 = Terminator =
 Config file: <code> /home/<USER>/.config/terminator </code>
