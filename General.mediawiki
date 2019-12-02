@@ -11,6 +11,10 @@ List:
 = Startup =
 All mount element in <code>/etc/fstab</code> are mounted on startup (except those with noauto option).
 
+== Services ==
+List:
+* get service : <code> systemctl | grep <SERVICE_NAME> </code>, eg. <code> systemctl | grep snap.docker </code>
+* get service log: <code> journalctl -u <SERVICE_NAME> -b </code>, eg. <code> journalctl -u snap.docker.dockerd.service -b </code>
 
 = Folder =
 Overview:
