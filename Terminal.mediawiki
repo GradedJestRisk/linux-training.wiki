@@ -78,6 +78,10 @@ List:
 * New terminal: Ctrl Alt T
 * New terminal tab: Ctrl Shift T
 * Change tab: Ctrl PageUp/Down - Ctrl Shift PageUp/Down
+Text:
+* copy: Shift Ctrl C or mouse selection
+* paste: Shift Ctrl C or mouse middle button
+[https://www.howtogeek.com/440558/how-to-copy-and-paste-text-at-linuxs-bash-shell/ See all ways]
 
 = Terminator =
 Config file: <code> /home/<USER>/.config/terminator </code>
