@@ -21,9 +21,12 @@ Aptitude <code> sudo apt-get install aptitude </code>
 Use synaptic <code> sudo apt-get synaptic </code>
 
 = snap =
+Make package [https://askubuntu.com/questions/618471/why-is-ubuntu-moving-to-snappy-packages less dependent] on linux distributions.
 
-Package manager 
-Install:  <code> sudo apt install snapd </code>
+== Install ==
+<code> sudo apt install snapd </code>
+
+== Overview ==
 {|
 |+ Commands
 ! Goal !! Command !!
@@ -38,6 +41,9 @@ Install:  <code> sudo apt install snapd </code>
 |-
 | switch to eclipse beta channel || snap refresh eclipse --beta || 
 |}
+
+== Run ==
+Run a GUI: <code>nohup snap run &</code>
 
 = SDKMAN!=
 SDK installer, eg. for Java <SDK_NAME> is 
