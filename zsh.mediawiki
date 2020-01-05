@@ -1,12 +1,19 @@
-= Install = 
+= General =
+List:
+* first release 1990, the name zsh derives from the name of Yale professor Zhong Shao (then a teaching assistant at Princeton University) — Paul Falstad regarded Shao's login-id, "zsh", as a good name for a shell.
+* [https://devhints.io/zsh Shortcuts]
 
+= Install = 
 <code> sudo apt-get install zsh </code>
 
 == plugin ==
 List:
-* Oh my zsh : <code>$ sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)" </code>
+* Oh my zsh : 
 * [https://github.com/rupa/z/wiki cd]
 
-= shortcuts =
-== oh my zsh==
-[https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet Cheatsheet]
+
+=== Oh my zsh ===
+List:
+* install: <code>$ sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)" </code>
+*  [https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet Cheatsheet]
+* upgrade manually: <code> upgrade_oh_my_zsh </code>
