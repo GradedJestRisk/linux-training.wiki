@@ -2,12 +2,17 @@
 
 == Overview ==
 List:
-* fetch all updates  <code> apt-get update </code>
-* search a package (in order to get the proper name) <code> apt-cache search <PACKAGE_PARTIAL_NAME> </code>
-* check installed version <code> apt-get policy <APPLICATION_NAME> </code>
-* install: <code> apt-get install <APPLICATION_NAME> </code>
-* remove application : <code> apt-get remove <APPLICATION_NAME> </code>
-* remove application and configuration files: <code> apt-get remove <APPLICATION_NAME> </code>
+* install
+** fetch all updates  <code> apt-get update </code>
+** search a package <code> apt-cache search <PACKAGE_PARTIAL_NAME> </code>
+** install: <code> sudo apt-get install <APPLICATION_NAME> </code>
+* installed
+** get info
+*** get all installed packages <code> apt list --installed </code>
+*** get installed version <code> apt-get policy <APPLICATION_NAME> </code>
+** remove
+***  application : <code> apt-get remove <APPLICATION_NAME> </code>
+***  application and configuration files: <code> apt-get remove <APPLICATION_NAME> </code>
 
 == PPA (personal package archive) ==
 List:
