@@ -1,0 +1,2 @@
+List:
+* get list of opened ports <code>sudo lsof -i -P -n | grep LISTEN</port>
