@@ -22,3 +22,4 @@ Then:
 * run <code> sudo modprobe vboxdrv </code>
 * if you get <code>modprobe: ERROR: could not insert 'vboxdrv': Operation not permitted</code>
 * disable UEFI secure boot in BIOS
+** [https://support.hp.com/sg-en/document/c04784866 Here for HP]
