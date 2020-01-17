@@ -9,7 +9,10 @@ List:
 
 
 = Startup =
-All mount element in <code>/etc/fstab</code> are mounted on startup (except those with noauto option).
+* all mount element in <code>/etc/fstab</code> are mounted on startup (except those with noauto option);
+* add application start through:
+** UI <code>  gnome-session-properties  </code> 
+** command line or <code>~/.config/autostart</code>
 
 == Services ==
 List:
