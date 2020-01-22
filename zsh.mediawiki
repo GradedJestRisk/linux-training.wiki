@@ -17,3 +17,10 @@ List:
 * install: <code>$ sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)" </code>
 *  [https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet Cheatsheet]
 * upgrade manually: <code> upgrade_oh_my_zsh </code>
+* remove one alias : edit <code> ~/.zshrc </code> and add unalias after source
+<pre>
+source $ZSH/oh-my-zsh.sh
+unalias gpf!
+</pre>
+
+
