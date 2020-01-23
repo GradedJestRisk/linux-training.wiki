@@ -1,0 +1,12 @@
+= Generation (ssh-keygen) =
+Overview:
+* generate: <code> ssh-keygen -t rsa -C “your_email@example.com”  </code>
+* get the public key (not private): <code> cat ~/.ssh/id_rsa.pub</code>
+* change passphrase: <code> ssh-keygen -p </code>
+
+= Agent (ssh-agent) =
+Overview:
+* start (if not working): <code> eval `ssh-agent` </code>
+* list all accessible keys (.ssh) : <code> ssh-add -l </code>
+* add a key : <code> ssh-add </code>
+* remove all keys: <code> ssh-add -D </code>
