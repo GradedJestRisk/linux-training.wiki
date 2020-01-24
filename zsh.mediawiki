@@ -13,6 +13,7 @@ List:
 
 
 === Oh my zsh ===
+
 List:
 * install: <code>$ sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)" </code>
 *  [https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet Cheatsheet]
@@ -22,5 +23,21 @@ List:
 source $ZSH/oh-my-zsh.sh
 unalias gpf!
 </pre>
+
+==== theme ====
+Built-in:
+* list
+** [https://github.com/ohmyzsh/ohmyzsh/tree/master/themes/ here]
+** or local in <code>ls ~/.oh-my-zsh/themes</code>
+* update ZSH_THEME="<theme_name>"
+
+
+
+Custom:
+* cd ~/.oh-my-zsh/custom/themes
+* git clone <REPO>
+* vi ~/.zshrc
+* update ZSH_THEME="<theme_name>"
+* zsh
 
 
