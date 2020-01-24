@@ -3,7 +3,12 @@ Welcome to the linux-training wiki!
 Linux stands for a modular operating system, including:
 * a kernel
 * a command-line interpreter ([https://github.com/GradedJestRisk/linux-training/wiki/Shell shell]): bash, zsh
-* a [https://github.com/GradedJestRisk/linux-training/wiki/Terminal terminal] (emulator): Xterm
+* a [https://github.com/GradedJestRisk/linux-training/wiki/Terminal terminal] (emulator): 
+** Xterm
+** [https://github.com/GradedJestRisk/linux-training/wiki/Terminal#terminator Terminator]
+** [https://github.com/GradedJestRisk/linux-training/wiki/Terminal#tilix Tilix]
 * a [https://github.com/GradedJestRisk/linux-training/wiki/Desktop-env desktop environment]: GNOME
 ** a graphical shell : Unity
 ** a communication protocol for display server : XWindow, Wayland
+* widget toolkit
+** gtk
