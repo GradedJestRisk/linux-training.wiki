@@ -25,15 +25,17 @@ unalias gpf!
 </pre>
 
 ==== theme ====
-Built-in:
+
+==== Built-in =====
+Steps:
 * list
-** [https://github.com/ohmyzsh/ohmyzsh/tree/master/themes/ here]
+** [https://github.com/ohmyzsh/ohmyzsh/wiki/Themes Overview here]
 ** or local in <code>ls ~/.oh-my-zsh/themes</code>
 * update ZSH_THEME="<theme_name>"
 
 
-
-Custom:
+===== Custom =====
+Steps:
 * cd ~/.oh-my-zsh/custom/themes
 * git clone <REPO>
 * vi ~/.zshrc
