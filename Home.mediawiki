@@ -11,4 +11,4 @@ Linux stands for a modular operating system, including:
 ** a graphical shell : Unity
 ** a communication protocol for display server : XWindow, Wayland
 * widget toolkit
-** gtk
+** [https://blog.gtk.org/2017/04/05/the-gtk-inspector/ gtk]
