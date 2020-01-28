@@ -59,6 +59,8 @@ Install with browser integration:
 * [https://addons.mozilla.org/en-US/firefox/addon/keepassxc-browser/ install web client plugin]
 * look for plugin on upper-right corner et connect to server
 
+Integration with SSH-agent doesn't work with [https://github.com/keepassxreboot/keepassxc/issues/4046 snap PM].
+
 
 = Hardware =
 
