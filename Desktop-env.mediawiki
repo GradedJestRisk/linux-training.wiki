@@ -1,6 +1,8 @@
 = General =
 List:
-* desktop environment: GNOME
+* desktop environment: 
+** GNOME 
+** tiling: i3
 * graphical shell : Unity
 * communication protocol for display server : XWindow, Wayland
 * [https://en.wikipedia.org/wiki/Comparison_of_terminal_emulators terminal emulator] (emulates a video terminal): Xterm, terminal, ITerm (MacOS)
