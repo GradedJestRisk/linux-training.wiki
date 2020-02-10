@@ -12,6 +12,7 @@ List:
 
 On startup, system:
 * mount all elements in <code>/etc/fstab</code> (except those with noauto option);
+* start [https://github.com/GradedJestRisk/linux-training/wiki/General#services services] with autostart option
 * start some applications, previously set up using:
 ** UI: use <code> gnome-session-properties </code>;
 ** CLI: create a autostart (<code>.desktop</code>) file in <code>~/.config/autostart</code> folder.
