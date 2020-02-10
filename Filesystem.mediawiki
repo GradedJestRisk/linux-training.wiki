@@ -7,7 +7,7 @@
 |-
 | Change owner || <code> chown OWNER FILE </code> || 
 |-
-| Soft link || <code> ln -s TARGET LINK_NAME </code> || 
+| Soft link || <code> ln -s TARGET LINK_NAME </code> (--symbolic) || 
 |-
 | Create folder || <code> mkdir FOLDER_NAME </code> || 
 |-
@@ -65,5 +65,13 @@ General:
 ** reverse order: <code> -r </code> (r for reverse)
 ** by modification time, newest first : <code> -t </code>
 * include hidden files: 
-** include: <code> -a <code> (a for all) 
-** sort them first <code> LC_COLLATE=C ls -a <code>
+** include: <code> -a </code> (a for all) 
+** sort them first <code> LC_COLLATE=C ls -a </code>
+* show file type: <code> -F </code>
+** <code> / </code> : directory 
+** <code> * </code> : executable
+** <code> @ </code> : symbolic link
+*** others (IPC)
+**** <code> | </code> : pipe
+**** <code> = </code> : socket
+**** <code> > </code> : door
