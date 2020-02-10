@@ -9,10 +9,27 @@ List:
 
 
 = Startup =
-* all mount element in <code>/etc/fstab</code> are mounted on startup (except those with noauto option);
-* add application start through:
-** UI <code>  gnome-session-properties  </code> 
-** command line or <code>~/.config/autostart</code>
+
+On startup, system:
+* mount all elements in <code>/etc/fstab</code> (except those with noauto option);
+* start some applications, previously set up using:
+** UI: use <code> gnome-session-properties </code>;
+** CLI: create a autostart (<code>.desktop</code>) file in <code>~/.config/autostart</code> folder.
+
+Sample of autostart file for Keepass : <code> keepassxc.desktop </code> file :
+<pre>
+[Desktop Entry]
+Type=Application
+Exec=/usr/bin/keepassxc
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name[en_US]=Keepass
+Name=Keepass
+Comment[en_US]=Password manager
+Comment=Password manager
+
+</pre>
 
 = Services =
 List:
