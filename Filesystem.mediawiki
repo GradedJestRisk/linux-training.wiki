@@ -56,3 +56,14 @@ Unmount
 Grateful <code># sudo umount DESTINATION_DIR -l</code>
 
 Forceful <code># sudo umount -f DESTINATION_DIR</code>
+
+= List (ls) =
+General:
+* list: <code> -l </code> (l for list)
+* sort
+** default is alphanumeric, ignoring hidden file dot prefix
+** reverse order: <code> -r </code> (r for reverse)
+** by modification time, newest first : <code> -t </code>
+* include hidden files: 
+** include: <code> -a <code> (a for all) 
+** sort them first <code> LC_COLLATE=C ls -a <code>
