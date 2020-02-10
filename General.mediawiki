@@ -1,5 +1,12 @@
 = Overview =
-RTFM : <code> man COMMAND_NAME </code> <br>
+RTFM : 
+* CLI: 
+** <code> man COMMAND_NAME </code> <br>
+** [ https://github.com/tldr-pages/tldr examples only]
+** [ https://www.ostechnix.com/3-good-alternatives-man-pages-every-linux-user-know/ examples only, with votes]
+* web:
+** [http://man.he.net/ fulltext]
+** [?? graphics]
 
 = Versions, etc.. =
 List:
