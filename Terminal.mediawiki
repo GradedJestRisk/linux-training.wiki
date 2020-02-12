@@ -14,23 +14,16 @@ Terminals:
 Default config file is <code> ~/.bashrc </code>, loaded at terminal start
 
 = Aliases =
+
 Overview
 * list <code>alias</code>
 * add <code>alias ALIAS_NAME='COMMAND'</code>
 * remove <code>unalias ALIAS_NAME</code>
 * run without alias <code> \command</code><br/>
-
-Sample: list
-* in list
-* directories blue and DIRECTORY_NAME/
-* readable size
-* print only file modification date and file name
-* aligned
-
-<br>
-Gives
-<code>alias ls='ls -lFh --color=always | awk '\''{print $5,$6,$7,$8,$9}'\'' | column -t'</code><br/>
-
+* define in terminal:
+** add to specific rc file
+** can be included in <code>.bash_aliases</code>
+** test without closing termninal <code> source .bash_aliases </code>
 
 = Command prompt =
 Alter PS1 variable in  <code> .bashrc  </code> <br/>
