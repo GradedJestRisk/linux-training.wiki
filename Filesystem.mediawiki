@@ -75,3 +75,14 @@ General:
 **** <code> | </code> : pipe
 **** <code> = </code> : socket
 **** <code> > </code> : door
+
+== enhance output ==
+List
+* in list
+* directories blue and DIRECTORY_NAME/
+* readable size
+* print only file modification date and file name
+* aligned
+
+Gives
+<code>alias ls='ls -lFh --color=always | awk '\''{print $5,$6,$7,$8,$9}'\'' | column -t'</code><br/>
