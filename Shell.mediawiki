@@ -1,6 +1,6 @@
 Shell Name Abbreviations:
 * sh - Bourne Shell
-* bash - Bourne-Again Shell
+* [https://github.com/GradedJestRisk/linux-training/wiki/bash bash] - Bourne-Again Shell
 * csh - C-Shell
 * ksh - Korn Shell
 * tcsh - see "THE T IN TCSH" in the manual
