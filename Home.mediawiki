@@ -2,7 +2,9 @@ Welcome to the linux-training wiki!
 
 Linux stands for a modular operating system, including:
 * a kernel
-* a command-line interpreter ([https://github.com/GradedJestRisk/linux-training/wiki/Shell shell]): bash, zsh
+* a command-line interpreter ([https://github.com/GradedJestRisk/linux-training/wiki/Shell shell]):
+** bash
+** zsh
 * a [https://github.com/GradedJestRisk/linux-training/wiki/Terminal terminal] (emulator): 
 ** Xterm
 ** [https://github.com/GradedJestRisk/linux-training/wiki/Terminal#terminator Terminator]
