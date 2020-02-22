@@ -8,4 +8,5 @@ Shell Name Abbreviations:
 
 List:
 * get current shell: <code> ps -p "$$" </code>
+* get default shell: <code> echo "$SHELL" </code>
 * change default shell: <code> chsh </code>
