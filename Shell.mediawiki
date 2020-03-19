@@ -11,4 +11,6 @@ List:
 * get default shell: <code> echo "$SHELL" </code>
 * change default shell: <code> chsh </code>
 
-[https://github.com/bats-core/bats-core Test framework for shell]
+Test framework for shell:
+* [https://github.com/bats-core/bats-core bats]
+* [https://github.com/kward/shunit2 shunit2]
