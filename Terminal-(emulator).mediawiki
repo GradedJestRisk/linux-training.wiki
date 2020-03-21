@@ -55,6 +55,3 @@ List:
 
 = Tilix =
 [https://gnunn1.github.io/tilix-web/ See here]
-
-= i3 =
-[https://github.com/i3/i3 i3]
