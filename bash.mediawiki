@@ -3,6 +3,9 @@ Using bash:
 * [https://google.github.io/styleguide/shell.xml Google Bash coding conventions]
 * [http://www.tldp.org/LDP/abs/html/ Bash advanced Guide]
 
+Default config file is <code> ~/.bashrc </code>, loaded at terminal start
+
+= Shorcuts =
 [https://www.ostechnix.com/list-useful-bash-keyboard-shortcuts/ Shortcuts]
 
 
