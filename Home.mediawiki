@@ -8,7 +8,7 @@ Linux stands for a modular operating system, including:
 * a [https://github.com/GradedJestRisk/linux-training/wiki/Terminal terminal] (emulator): 
 ** Xterm
 ** [https://github.com/GradedJestRisk/linux-training/wiki/Terminal#terminator Terminator]
-** [https://github.com/GradedJestRisk/linux-training/wiki/Terminal#tilix Tilix]
+** [https://github.com/GradedJestRisk/linux-training/wiki/Terminal-(emulator)#tilix Tilix]
 * a [https://github.com/GradedJestRisk/linux-training/wiki/Desktop-env desktop environment]: GNOME
 ** a graphical shell : Unity
 ** a communication protocol for display server : XWindow, Wayland
