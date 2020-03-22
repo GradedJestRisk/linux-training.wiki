@@ -63,7 +63,7 @@ List:
 ** copy: select
 ** paste: middle button
 
-= Window manager =
+= Window manager (WM) =
 List installed: <code>ls /usr/share/xsessions/*.desktop</code>
 
 == Tiling window manager ==
