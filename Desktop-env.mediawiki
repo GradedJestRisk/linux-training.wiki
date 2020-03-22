@@ -63,9 +63,12 @@ List:
 ** copy: select
 ** paste: middle button
 
-= Tiling window manager =
+= Window manager =
+List installed: <code>ls /usr/share/xsessions/*.desktop</code>
 
-== i3 ==
+== Tiling window manager ==
+
+=== i3 ===
 [https://github.com/i3/i3 i3]
 
 List:
