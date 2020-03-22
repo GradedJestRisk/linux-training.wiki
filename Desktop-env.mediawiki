@@ -69,10 +69,29 @@ List installed: <code>ls /usr/share/xsessions/*.desktop</code>
 == Tiling window manager ==
 
 === i3 ===
-[https://github.com/i3/i3 i3]
+[https://github.com/i3/i3 i3 repo]
 
-List:
+Install:
 * [https://i3wm.org/docs/repositories.html Install, from i3 stable repository]
+* [https://fedoramagazine.org/getting-started-i3-window-manager/ Take a tour here]
 * open a new session and choose i3
 * make it default: <code>update-alternatives --install /usr/bin/x-session-manager x-session-manager /usr/bin/i3 
 60</code>
+
+==== shortcuts ====
+
+List ($mod +):
+* start i3: Enter
+* start app: d (dmenu)
+* split:
+** vertically: v
+** horizontally: h
+* full-screen: f
+* close window: Shift Q
+* exit i3: Shift E
+
+
+
+Cheatsheet:
+* [https://imgur.com/t/i3wm/gtVaNdU keyboard map]
+* [https://cheatography.com/ishyesh/cheat-sheets/i3-shortcuts/ classic]
