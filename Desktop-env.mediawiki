@@ -29,7 +29,7 @@ GNOME uses as:
 
 Alternatives:
 * window manager
-** tiling: i3
+** tiling: [[i3]]
 * graphical shell : Unity
 * communication protocol for display server : XWindow
 
@@ -46,11 +46,12 @@ Useful settings:
 * show full date on upper bar  <code> gsettings set org.gnome.desktop.interface clock-show-date true </code>
 
 == shortcuts ==
+
+=== General ===
 [https://askubuntu.com/questions/26056/where-are-gnome-keyboard-shortcuts-stored Export them ?]
 
 Useful:
 * take screenshot and copy to clipboard <code> gnome-screenshot -a -c </code>
-
 
 === UI ===
 List:
@@ -61,3 +62,14 @@ List:
 * Mouse (X clipboard):
 ** copy: select
 ** paste: middle button
+
+= Tiling window manager =
+
+== i3 ==
+[https://github.com/i3/i3 i3]
+
+List:
+* [https://i3wm.org/docs/repositories.html Install, from i3 stable repository]
+* open a new session and choose i3
+* make it default: <code>update-alternatives --install /usr/bin/x-session-manager x-session-manager /usr/bin/i3 
+60</code>
