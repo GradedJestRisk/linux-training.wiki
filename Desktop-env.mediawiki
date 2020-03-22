@@ -1,13 +1,40 @@
 = General =
-List:
-* desktop environment: 
-** GNOME 
+
+Desktop environment is made of: 
+* graphical-based UI (GUI)
+** graphical shell 
+** window manager
+*** stacking 
+*** compositing
+*** tiling (non-overlapping frames)
+** widget toolkit
+** communication protocol for display server
+* text-based UI
+** [https://github.com/GradedJestRisk/linux-training/wiki/Terminal-(emulator) terminal (emulator)] 
+
+Common:  
+* GNOME
+* KDE
+
+GNOME uses as:
+* graphical-based UI (GUI)
+** graphical shell : GNOME 3
+** window manager: 
+*** compositing : Mutter (also Wayland compositor)
+*** tiling: PaperWM
+** widget toolkit: Gtk [https://www.reddit.com/r/linuxmasterrace/comments/806g1y/would_gtk_still_be_gtk_if_gimp_switched_to_qt/ GNOME ToolKit]
+** communication protocol for display server : Wayland
+* text-based UI
+** terminal: GNOME terminal
+
+Alternatives:
+* window manager
 ** tiling: i3
 * graphical shell : Unity
-* communication protocol for display server : XWindow, Wayland
-* [https://en.wikipedia.org/wiki/Comparison_of_terminal_emulators terminal emulator] (emulates a video terminal): Xterm, terminal, ITerm (MacOS)
+* communication protocol for display server : XWindow
 
 = GNOME = 
+Version is stored in <code>/usr/share/gnome/gnome-version.xml</code>
 
 == Settings == 
 
