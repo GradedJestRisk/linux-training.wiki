@@ -1,3 +1,5 @@
 List:
 * get list of opened ports <code>sudo lsof -i -P -n | grep LISTEN</code>
 * kill process listening on specific port <code>lsof -ti tcp:<PORT> | xargs kill</code>
+* get active internet interface
+* monitor traffic <code>sudo itop</code> or <code>sudo itop -i <INTERFACE></code> 
