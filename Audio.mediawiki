@@ -1,0 +1,32 @@
+= Pulse=
+
+== Input (source) ==
+List:
+* get: <code>pactl list short source</code>
+* set default for current session (lost at reboot): <code>pactl set-default-source'<SOURCE_NAME>'</code>
+
+== Output (sink) ==
+List:
+* get: <code>pactl list short sinks</code>
+* set default for current session (lost at reboot): <code>pactl set-default-sink '<SINK_NAME>'</code>
+
+== default ==
+Steps:
+* get input/output number using 
+** <code>pactl list short sinks</code>
+** <code>pactl list short sources</code>
+* edit system pulse conf<code>sudo vi /etc/pulse/default.pa</code>
+* uncomment the following lines
+<pre>
+### Make some devices default
+#set-default-sink output
+#set-default-source input
+</pre>
+* replace output/input by their values
+<pre>
+### Make some devices default
+set-default-sink 1
+set-default-source 2
+</pre>
+* delete user pulse config  <code> rm -rf ~/.config/pulse</code>
+* reboot
