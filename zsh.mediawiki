@@ -25,8 +25,11 @@ unalias gpf!
 </pre>
 
 ==== theme ====
+Look for 
+* [https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/af-magic.zsh-theme af-magic]
+* [https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/bira.zsh-theme bira]
 
-==== Built-in =====
+==== Built-in ====
 Steps:
 * list
 ** [https://github.com/ohmyzsh/ohmyzsh/wiki/Themes Overview here]
