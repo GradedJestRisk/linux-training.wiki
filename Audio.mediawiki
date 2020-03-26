@@ -1,5 +1,5 @@
 = Pulse=
-
+From [https://rastating.github.io/setting-default-audio-device-in-ubuntu-18-04/ here]
 == Input (source) ==
 List:
 * get: <code>pactl list short source</code>
