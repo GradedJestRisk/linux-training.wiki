@@ -58,7 +58,7 @@ Steps from [https://sdkman.io/install  official site]:
 * bootstrap install <code> curl -s "https://get.sdkman.io" | bash </code>
 * get new environment <code> source "/home/<USER>/.sdkman/bin/sdkman-init.sh" </code>
 * check version <code> sdk version </code>
-
+* configure bash & zsh (consider using plugins)
 
 ==General==
 Config file is <code> ~/.sdkman/etc/config  </code><br/>
