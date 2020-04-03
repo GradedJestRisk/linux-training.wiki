@@ -15,8 +15,9 @@ Terminals:
 
 * [https://en.wikipedia.org/wiki/Comparison_of_terminal_emulators terminal emulator Full list here] 
 
-On copy/paste between UI and terminal, see 
-[https://www.howtogeek.com/440558/how-to-copy-and-paste-text-at-linuxs-bash-shell/ here]
+Shortcuts:
+* on copy/paste between UI and terminal, see [https://www.howtogeek.com/440558/how-to-copy-and-paste-text-at-linuxs-bash-shell/ here]
+* on cursor move, see [https://images.ctfassets.net/f20lfrunubsq/6kJJuzzc3vjFW9BH6NAvW0/561fc3bee6dbb7022d928b616047bef6/sheets.001.jpeg here]
 
 = Gnome terminal=
 
