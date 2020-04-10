@@ -12,11 +12,9 @@ The sound servers PulseAudio work on top of ALSA and implements sound card devic
 General:
 * restart: <code>sudo alsa force-reload </code>
 
-
 = Pulse =
 General:
-* GUI is pavucontrol
-
+* GUI is pavucontrol : you can mute a window in Playback tab
 
 == Heatheck ==
 
