@@ -53,3 +53,7 @@ General:
 
 Modules:
 * loopback (hear your voice>: <code> pactl load-module module-loopback latency_msec=1 </code>
+
+= Alsa =
+General:
+* restart: <code>sudo alsa force-reload </code>
