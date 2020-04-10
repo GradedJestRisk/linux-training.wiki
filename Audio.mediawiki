@@ -7,7 +7,9 @@ Heatheck:
 * check if running: <code>pulseaudio --check</code>
 * stop pulse: <code>pulseaudio -k | --kill </code>
 * show logs: <code>pulseaudio -v | --verbose </code>
-* start : <code>pulseaudio -D | --daemon </code>
+* start as service: <code>systemctl --user restart pulseaudio.service</code>
+* start (?): <code>pulseaudio -D | --daemon </code>
+
 
 Modules:
 * list modules: <code>pactl list short modules</code>
