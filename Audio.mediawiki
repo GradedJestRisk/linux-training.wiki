@@ -1,11 +1,31 @@
 = Pulse=
+General:
+* GUI is pavucontrol
+
+
+Heatheck:
+* check if running: <code>pulseaudio --check</code>
+* stop pulse: <code>pulseaudio -k | --kill </code>
+* show logs: <code>pulseaudio -v | --verbose </code>
+* start : <code>pulseaudio -D | --daemon </code>
+
+Modules:
+* list modules: <code>pactl list short modules</code>
+* load module: <code>pactl load-module <MODULE_NAME></code>
+* unload module: <code>pactl unload-module <MODULE_NAME></code>
+
+
+
+
+== Set device ==
+
 From [https://rastating.github.io/setting-default-audio-device-in-ubuntu-18-04/ here]
-== Input (source) ==
+=== Input (source) ===
 List:
 * get: <code>pactl list short source</code>
 * set default for current session (lost at reboot): <code>pactl set-default-source'<SOURCE_NAME>'</code>
 
-== Output (sink) ==
+=== Output (sink) ===
 List:
 * get: <code>pactl list short sinks</code>
 * set default for current session (lost at reboot): <code>pactl set-default-sink '<SINK_NAME>'</code>
