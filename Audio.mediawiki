@@ -1,14 +1,32 @@
-= Pulse=
+= General =
+If you need audio editing, you need a:
+* real-time kernel;
+* using JACK instead of PulseAUdio.
+
+= ALSA =
+ALSA: Advanced Linux Sound Architecture, API for sound card device drivers
+The sound servers PulseAudio work on top of ALSA and implements sound card device drivers.
+
+[https://en.wikipedia.org/wiki/JACK_Audio_Connection_Kit#/media/File:Linux_kernel_and_daemons_with_exclusive_access.svg overview here]
+
+General:
+* restart: <code>sudo alsa force-reload </code>
+
+
+= Pulse =
 General:
 * GUI is pavucontrol
 
 
-Heatheck:
+== Heatheck ==
+
+General:
 * check if running: <code>pulseaudio --check</code>
 * stop pulse: <code>pulseaudio -k | --kill </code>
 * show logs: <code>pulseaudio -v | --verbose </code>
 * start as service: <code>systemctl --user restart pulseaudio.service</code>
 * start (?): <code>pulseaudio -D | --daemon </code>
+* if problem persists, restarts ALSA
 
 == Set device ==
 
@@ -53,7 +71,3 @@ General:
 
 Modules:
 * loopback (hear your voice>: <code> pactl load-module module-loopback latency_msec=1 </code>
-
-= Alsa =
-General:
-* restart: <code>sudo alsa force-reload </code>
