@@ -15,6 +15,9 @@ General:
 = Pulse =
 General:
 * GUI is pavucontrol : you can mute a window in Playback tab
+* config file are:
+** system-wide: <code>/etc/pulse/default.pa</code>
+** user: <code> ~/.config/pulse/default.pa </code>
 
 == Heatheck ==
 
