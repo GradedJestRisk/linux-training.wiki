@@ -164,6 +164,20 @@ List:
 | Call with parameter || <code> $bar = function_name $foo </code>
 |}
 
+= Return code =
+
+Convention:
+* successful: 0
+* error: 1
+* specific error: 2 to 255, see [http://www.tldp.org/LDP/abs/html/exitcodes.html here]
+
+List:
+* set return code:<code>exit $RETURN_CODE</code>
+* get return code: <code>$?</code>
+
+
+
+
 = Quickies=
 List:
 * execute a command frequently: <code> while sleep <TIME_SECONDS>; do <COMMAND>; done; </code>
