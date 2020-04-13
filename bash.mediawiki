@@ -165,5 +165,8 @@ List:
 |}
 
 = Quickies=
-<code> while sleep <TIME_SECONDES>; do <COMMAND>; done; </code>
+List:
+* execute a command frequently: <code> while sleep <TIME_SECONDS>; do <COMMAND>; done; </code>
+
+
 
