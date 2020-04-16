@@ -6,3 +6,6 @@ Linux stands for a modular operating system, including:
 ** bash
 ** zsh
 * [https://github.com/GradedJestRisk/linux-training/wiki/Desktop-env a desktop environment]
+
+Staging:
+* [https://askubuntu.com/questions/131044/how-can-i-input-punctuation-marks-like-ellipsis Type using unicode character]: Shift Ctrl U, enter unicode code, then Return
