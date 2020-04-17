@@ -19,6 +19,7 @@ List:
 == PPA (personal package archive) ==
 List:
 * [ https://launchpad.net/ get PPA description ]
+* list local ppa: <code>ls -l /etc/apt/sources.list.d/</code>
 * add (update afterwards): <code> sudo add-apt-repository ppa:<USER_NAME>:<PACKAGE_NAME></code> 
 
 == enhanced CLI ==
