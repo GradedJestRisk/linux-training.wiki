@@ -2,18 +2,20 @@
 
 == Overview ==
 List:
+* get installed
+** get info
+*** get all installed packages <code> apt list --installed </code>
+*** get installed version <code> apt-get policy <APPLICATION_NAME> </code>
 * install
 ** fetch all updates  <code> apt-get update </code>
 ** search a package <code> apt-cache search <PACKAGE_PARTIAL_NAME> </code>
 ** install: <code> sudo apt-get install <APPLICATION_NAME> </code>
-* installed
-** get info
-*** get all installed packages <code> apt list --installed </code>
-*** get installed version <code> apt-get policy <APPLICATION_NAME> </code>
-** remove
+* upgrade
+** fetch all updates  <code> apt-get update </code>
+** install them  <code> apt-get upgrade </code>
+* remove
 ***  application : <code> apt-get remove <APPLICATION_NAME> </code>
 ***  application and configuration files: <code> apt-get remove <APPLICATION_NAME> </code>
-* add public key (message <code>  The following signatures couldn't be verified because the public key is not available <KEY> </code>: <code>sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys <KEY>   </code>
 
 
 == PPA (personal package archive) ==
@@ -21,6 +23,14 @@ List:
 * [ https://launchpad.net/ get PPA description ]
 * list local ppa: <code>ls -l /etc/apt/sources.list.d/</code>
 * add (update afterwards): <code> sudo add-apt-repository ppa:<USER_NAME>:<PACKAGE_NAME></code> 
+* add public key (message <code>  The following signatures couldn't be verified because the public key is not available <KEY> </code>: <code>sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys <KEY>   </code>
+* remove ppa:
+** command-line: <code>sudo add-apt-repository --remove ppa:PPA_Name/ppa</code>
+** ppa and application : 
+<pre>
+sudo apt-get install ppa-purge
+sudo ppa-purge <PPA_URL>
+</pre>
 
 == enhanced CLI ==
 Aptitude <code> sudo apt-get install aptitude </code>
