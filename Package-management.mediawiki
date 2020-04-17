@@ -13,6 +13,8 @@ List:
 ** remove
 ***  application : <code> apt-get remove <APPLICATION_NAME> </code>
 ***  application and configuration files: <code> apt-get remove <APPLICATION_NAME> </code>
+* add public key (message <code>  The following signatures couldn't be verified because the public key is not available <KEY> </code>: <code>sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys <KEY>   </code>
+
 
 == PPA (personal package archive) ==
 List:
