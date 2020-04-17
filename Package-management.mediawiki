@@ -26,11 +26,7 @@ List:
 * add public key (message <code>  The following signatures couldn't be verified because the public key is not available <KEY> </code>: <code>sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys <KEY>   </code>
 * remove ppa:
 ** command-line: <code>sudo add-apt-repository --remove ppa:PPA_Name/ppa</code>
-** ppa and application : 
-<pre>
-sudo apt-get install ppa-purge
-sudo ppa-purge <PPA_URL>
-</pre>
+
 
 == enhanced CLI ==
 Aptitude <code> sudo apt-get install aptitude </code>
