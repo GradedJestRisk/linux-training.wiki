@@ -14,5 +14,6 @@ Overview:
 = Connection =
 List:
 * <code>ssh -i <KEY_FILENAME_WITHOUT_.PUB>  <SERVER> </code>
+* expose distant port <DISTANT_PORT> on localhost:<LOCAL_PORT> <code>ssh -i -L <LOCAL_PORT>:localhost:<DISTANT_PORT> <KEY_FILENAME_WITHOUT_.PUB>  <SERVER> </code>
 
 
