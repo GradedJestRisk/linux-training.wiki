@@ -10,3 +10,9 @@ Overview:
 * list all accessible keys (.ssh) : <code> ssh-add -l </code>
 * add a key : <code> ssh-add </code>
 * remove all keys: <code> ssh-add -D </code>
+
+= Connection =
+List:
+* <code>ssh -i <KEY_FILENAME_WITHOUT_.PUB>  <SERVER> </code>
+
+
