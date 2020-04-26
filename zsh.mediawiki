@@ -26,6 +26,7 @@ unalias gpf!
 
 == plugin ==
 Choose [https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins here]
+
 Edit <code>.zshrc</code> to set <code>plugins</code> variable before loading oh-my-zsh
 <pre>
 # Select plugins
@@ -39,10 +40,11 @@ unalias gpf!
 
 # Redefine aliases
 alias npmI='npm init --yes'
-
 </pre>
 
-=== theme ===
+Reload all <code> zsh </code>
+
+== theme ==
 Look for 
 * [https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/af-magic.zsh-theme af-magic]
 * [https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/bira.zsh-theme bira]
@@ -55,7 +57,7 @@ Steps:
 * update ZSH_THEME="<theme_name>"
 
 
-==== Custom ====
+=== Custom ===
 Steps:
 * cd ~/.oh-my-zsh/custom/themes
 * git clone <REPO>
