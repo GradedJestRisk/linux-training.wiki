@@ -8,8 +8,10 @@ List:
 
 = plugin =
 List:
-* Oh my zsh : 
+* [https://github.com/GradedJestRisk/linux-training/wiki/zsh#oh-my-zsh  Oh my zsh]
 * [https://github.com/rupa/z/wiki cd]
+
+== install ==
 
 
 = Oh my zsh =
