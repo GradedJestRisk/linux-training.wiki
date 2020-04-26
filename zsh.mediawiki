@@ -6,13 +6,13 @@ List:
 = Install = 
 <code> sudo apt-get install zsh </code>
 
-== plugin ==
+= plugin =
 List:
 * Oh my zsh : 
 * [https://github.com/rupa/z/wiki cd]
 
 
-=== Oh my zsh ===
+= Oh my zsh =
 
 List:
 * install: <code>$ sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)" </code>
@@ -24,12 +24,30 @@ source $ZSH/oh-my-zsh.sh
 unalias gpf!
 </pre>
 
-==== theme ====
+== plugin ==
+Choose [https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins here]
+Edit <code>.zshrc</code> to set <code>plugins</code> variable before loading oh-my-zsh
+<pre>
+# Select plugins
+plugins=(git)
+plugins+=(zsh-nvm)
+
+source $ZSH/oh-my-zsh.sh
+
+# Undefine dangerous aliases
+unalias gpf!
+
+# Redefine aliases
+alias npmI='npm init --yes'
+
+</pre>
+
+=== theme ===
 Look for 
 * [https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/af-magic.zsh-theme af-magic]
 * [https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/bira.zsh-theme bira]
 
-==== Built-in ====
+=== Built-in ===
 Steps:
 * list
 ** [https://github.com/ohmyzsh/ohmyzsh/wiki/Themes Overview here]
@@ -37,12 +55,10 @@ Steps:
 * update ZSH_THEME="<theme_name>"
 
 
-===== Custom =====
+==== Custom ====
 Steps:
 * cd ~/.oh-my-zsh/custom/themes
 * git clone <REPO>
 * vi ~/.zshrc
 * update ZSH_THEME="<theme_name>"
 * zsh
-
-
