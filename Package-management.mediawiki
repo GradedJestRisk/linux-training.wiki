@@ -3,8 +3,9 @@
 == Overview ==
 List:
 * get installed
-** get info
+** get installed
 *** get all installed packages <code> apt list --installed </code>
+*** check if package is installed <code> apt list --installed <APPLICATION_NAME> </code>
 *** get installed version <code> apt-get policy <APPLICATION_NAME> </code>
 * install
 ** fetch all updates  <code> apt-get update </code>
