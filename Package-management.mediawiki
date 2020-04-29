@@ -94,6 +94,12 @@ Upgrade modes:
 * normal
 
 == Ubuntu ==
-List:
-* check strategy: <code>vi /etc/update-manager/release-upgrades </code>
-* check for upgrades: <code>do-release-upgrade</code>
+
+List & change upgrade mode:
+* CLI : <code>vi /etc/update-manager/release-upgrades </code>
+* GUI: run <code>software-properties-gtk</code> (Software & update, update tab
+
+Processed to upgrade:
+* CLI: <code>do-release-upgrade</code>
+* GUI
+
