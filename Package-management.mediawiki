@@ -86,3 +86,14 @@ Overview:
 * show version used <code> sdk current <SDK_NAME> </code>
 * check for upgrade <code> sdk upgrade <SDK_NAME> </code>
 * remove <code> sdk remove <SDK_NAME> </code>
+
+= Distribution-level =
+
+Upgrade modes:
+* Long-Term Support (LTS)
+* normal
+
+== Ubuntu ==
+List:
+* check strategy: <code>vi /etc/update-manager/release-upgrades </code>
+* check for upgrades: <code>do-release-upgrade</code>
