@@ -1,7 +1,9 @@
 = Process =
 
 == Log ==
-[https://fabianlee.org/2018/12/02/ubuntu-auditing-sudo-commands-and-forwarding-audit-logs-using-syslog/ Log process calls]
+Log process calls
+* [https://fabianlee.org/2018/12/02/ubuntu-auditing-sudo-commands-and-forwarding-audit-logs-using-syslog/ ]
+* [https://unix.stackexchange.com/questions/84847/is-there-an-easy-way-to-log-all-commands-executed-including-command-line-argume]
 
 == Start ==
 Background/Foreground:
