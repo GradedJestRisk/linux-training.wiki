@@ -1,6 +1,9 @@
 = Process =
 
-==Start==
+== Log ==
+[https://fabianlee.org/2018/12/02/ubuntu-auditing-sudo-commands-and-forwarding-audit-logs-using-syslog/ Log process calls]
+
+== Start ==
 Background/Foreground:
 * start process in background <code> <COMMAND> & </code>
 * bring process in foreground <code> fg <PROCESS_ID> </code>
