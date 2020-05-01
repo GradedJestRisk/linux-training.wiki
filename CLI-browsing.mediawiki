@@ -1,0 +1,4 @@
+To browse directories, consider using:
+* aliases
+* [https://ascendances.wordpress.com/2014/03/03/naviguer-entre-repertoires-avec-popd-pushd-et-cd/ popd/pushd]
+* [zsh plugin]
