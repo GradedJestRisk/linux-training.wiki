@@ -14,3 +14,5 @@ List:
 Test framework for shell:
 * [https://github.com/bats-core/bats-core bats]
 * [https://github.com/kward/shunit2 shunit2]
+
+Consider using [http://redsymbol.net/articles/unofficial-bash-strict-mode/ strict mode]
