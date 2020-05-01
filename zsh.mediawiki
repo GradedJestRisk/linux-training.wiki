@@ -14,7 +14,7 @@ List:
 <pre>
 curl -o $HOME/scripts/z.sh https://raw.githubusercontent.com/rupa/z/master/z.sh && echo '. $HOME/scripts/z.sh' >> .zshrc && zsh</pre>
 ** use
-*** cd around: <code>cd /tmp && cd $HOME && cd /usr </cd>
+*** cd around: <code>cd /tmp && cd $HOME && cd /usr </code>
 *** Ignore message <code> _z_dirs:2: no such file or directory: /home/topi/.z </code>
 *** now try <code>z tm</code> and hit complete, will autocomplete to <code>z /tmp</code>
 
