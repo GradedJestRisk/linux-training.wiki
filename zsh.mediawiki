@@ -9,7 +9,14 @@ List:
 = plugin =
 List:
 * [https://github.com/GradedJestRisk/linux-training/wiki/zsh#oh-my-zsh  Oh my zsh]
-* [https://github.com/rupa/z/wiki cd]
+* [https://github.com/rupa/z/wiki browse][frecency]
+** install:
+<pre>
+curl -o $HOME/scripts/z.sh https://raw.githubusercontent.com/rupa/z/master/z.sh && echo '. $HOME/scripts/z.sh' >> .zshrc && zsh</pre>
+** cd around: <code>cd /tmp && cd $HOME && cd /usr </cd>
+** Ignore message <code> _z_dirs:2: no such file or directory: /home/topi/.z </code>
+** now try <code>z tm</code> and hit complete, will autocomplete to <code>z /tmp</code>
+
 
 == install ==
 
