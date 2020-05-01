@@ -9,7 +9,7 @@ List:
 = plugin =
 List:
 * [https://github.com/GradedJestRisk/linux-training/wiki/zsh#oh-my-zsh  Oh my zsh]
-* [https://github.com/rupa/z/wiki browse][frecency]
+* [https://github.com/rupa/z/wiki browse quicky]
 ** install:
 <pre>
 curl -o $HOME/scripts/z.sh https://raw.githubusercontent.com/rupa/z/master/z.sh && echo '. $HOME/scripts/z.sh' >> .zshrc && zsh</pre>
