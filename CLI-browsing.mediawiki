@@ -1,4 +1,4 @@
 To browse directories considering [https://en.wikipedia.org/wiki/Frecency frecency] consider using:
-* [aliases https://github.com/GradedJestRisk/linux-training/wiki/bash#aliases]
+* [https://github.com/GradedJestRisk/linux-training/wiki/bash#aliases aliases]
 * [https://ascendances.wordpress.com/2014/03/03/naviguer-entre-repertoires-avec-popd-pushd-et-cd/ popd/pushd]
 * [https://github.com/GradedJestRisk/linux-training/wiki/zsh#plugin zsh plugin]
