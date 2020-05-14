@@ -4,3 +4,14 @@ List:
 * get active internet interface
 * monitor traffic <code>sudo itop</code> or <code>sudo itop -i <INTERFACE></code> 
 * export port through ngrok: <code>./ngrok http 80</code>
+
+= curl =
+
+== PUT ==
+JSON
+<pre>
+curl --header "Content-Type: application/json" \
+  --request PUT \
+  --data '{"username":"xyz","password":"xyz"}' \
+  http://httpbin.org/put
+</pre>
