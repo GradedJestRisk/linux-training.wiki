@@ -12,6 +12,21 @@ route
 httpry -i eth0
 </pre>
 
+In another terminal
+<pre>
+curl --header "Content-Type: application/json" \                                                                                                                                                                                                    
+  --request PUT \
+  --data '{}' \
+  http://httpbin.org/put
+</pre>
+
+You''l get
+<pre>
+Starting capture on enp0s31f6 interface
+2020-05-14 21:31:36	192.168.1.14	34.230.193.231	>	PUT	httpbin.org	/put	HTTP/1.1	
+2020-05-14 21:31:36	34.230.193.231	192.168.1.14	<	-	-	-	HTTP/1.1	100	
+</pre>
+
 = curl =
 
 == PUT ==
