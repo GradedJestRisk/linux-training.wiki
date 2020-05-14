@@ -35,6 +35,13 @@ Aptitude <code> sudo apt-get install aptitude </code>
 == GUI ==
 Use synaptic <code> sudo apt-get synaptic </code>
 
+= apk (alpine) =
+[https://wiki.alpinelinux.org/wiki/Alpine_Linux_package_management API]
+
+List:
+* refresh cache: <code> apk update</code>
+* install: <code> apk add PACKAGE_NAME</code>
+
 = snap =
 Make package [https://askubuntu.com/questions/618471/why-is-ubuntu-moving-to-snappy-packages less dependent] on linux distributions. All installed bin in <code>/snap/bin </code>
 
