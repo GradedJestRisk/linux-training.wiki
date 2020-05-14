@@ -26,7 +26,7 @@ Starting capture on enp0s31f6 interface
 2020-05-14 21:31:36	34.230.193.231	192.168.1.14	<	-	-	-	HTTP/1.1	100	
 </pre>
 * details: <code> sudo tcpflow -p -c -i INTERFACE_NAME port 80 </code>
-You''l get
+You wil get
 <pre>
 192.168.001.014.45326-034.230.193.231.00080: PUT /put HTTP/1.1
 Host: httpbin.org
