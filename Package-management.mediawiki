@@ -42,6 +42,14 @@ List:
 * refresh cache: <code> apk update</code>
 * install: <code> apk add PACKAGE_NAME</code>
 
+The message <code>unsatisfiable constraints </code> means there's no such package
+<pre>
+bash-5.0# apk add llvm-toolset-7
+ERROR: unsatisfiable constraints:
+  llvm-toolset-7 (missing):
+    required by: world[llvm-toolset-7]
+</pre>
+
 = snap =
 Make package [https://askubuntu.com/questions/618471/why-is-ubuntu-moving-to-snappy-packages less dependent] on linux distributions. All installed bin in <code>/snap/bin </code>
 
