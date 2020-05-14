@@ -1,7 +1,7 @@
 = Overview =
 
 List:
-* add to path <code>export PATH=$PATH:PATh_TO_ADD</code>
+* add to path <code>export PATH=$PATH:PATH_TO_ADD</code>
 
 {|
 ! Need !! Syntax 
