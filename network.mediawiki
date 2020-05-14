@@ -6,13 +6,10 @@ List:
 * export port through ngrok: <code>./ngrok http 80</code>
 
 = sniff local calls to outside =
-<pre>
-sudo apt-get install httpry
-route
-httpry -i eth0
-</pre>
 
-In another terminal
+First, get interface name <code>route</code>
+
+In another terminal, get this ready
 <pre>
 curl --header "Content-Type: application/json" \                                                                                                                                                                                                    
   --request PUT \
@@ -20,12 +17,27 @@ curl --header "Content-Type: application/json" \
   http://httpbin.org/put
 </pre>
 
+Then: 
+* overview : <code> httpry -i INTERFACE_NAME </code>
 You''l get
 <pre>
 Starting capture on enp0s31f6 interface
 2020-05-14 21:31:36	192.168.1.14	34.230.193.231	>	PUT	httpbin.org	/put	HTTP/1.1	
 2020-05-14 21:31:36	34.230.193.231	192.168.1.14	<	-	-	-	HTTP/1.1	100	
 </pre>
+* details: <code> sudo tcpflow -p -c -i INTERFACE_NAME port 80 <code>
+You''l get
+<pre>
+192.168.001.014.45326-034.230.193.231.00080: PUT /put HTTP/1.1
+Host: httpbin.org
+User-Agent: curl/7.58.0
+Accept: */*
+Content-Type: application/json
+Content-Length: 35
+{"username":"xyz","password":"xyz"}
+(..)
+</pre>
+
 
 = curl =
 
