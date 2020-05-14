@@ -5,6 +5,13 @@ List:
 * monitor traffic <code>sudo itop</code> or <code>sudo itop -i <INTERFACE></code> 
 * export port through ngrok: <code>./ngrok http 80</code>
 
+= sniff local calls to outside =
+<pre>
+sudo apt-get install httpry
+route
+httpry -i eth0
+</pre>
+
 = curl =
 
 == PUT ==
