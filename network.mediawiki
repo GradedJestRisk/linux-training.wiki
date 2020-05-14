@@ -19,7 +19,7 @@ curl --header "Content-Type: application/json" \
 
 Then: 
 * overview : <code> sudo httpry -i INTERFACE_NAME </code>
-You''l get
+You will get
 <pre>
 Starting capture on enp0s31f6 interface
 2020-05-14 21:31:36	192.168.1.14	34.230.193.231	>	PUT	httpbin.org	/put	HTTP/1.1	
