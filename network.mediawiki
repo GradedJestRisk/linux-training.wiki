@@ -4,6 +4,8 @@ List:
 * get active internet interface
 * monitor traffic <code>sudo itop</code> or <code>sudo itop -i <INTERFACE></code> 
 * export port through ngrok: <code>./ngrok http 80</code>
+* get domain details <code>whois <DOMAIN> </code>
+* get DNS details <code>host -v <DOMAIN> </code>
 
 = sniff local calls to outside =
 
