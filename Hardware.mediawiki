@@ -59,3 +59,11 @@ Bus 001 Device 016: ID 0a12:1243 Cambridge Silicon Radio, Ltd USB Receiver
 (..)
 </pre>
 
+Have a look at 
+<pre>Bus 001 Device 016: ID 0a12:1243 Cambridge Silicon Radio, Ltd USB Receiver</pre>
+
+
+Its <code>0a12:1243</code> is made of
+* vendor ID (aka Manufacturer ID): <code> 0a12 </code>
+* product ID: <code> 1243 </code>
+
