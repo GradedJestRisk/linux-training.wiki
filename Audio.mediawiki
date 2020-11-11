@@ -1,5 +1,7 @@
 = General =
 
+Test sound: <code>espeak hello</code>
+
 == Overview ==
 
 [https://en.wikipedia.org/wiki/PulseAudio#/media/File:Linux_kernel_and_daemons_with_exclusive_access.svg Layers]:
