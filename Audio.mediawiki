@@ -126,7 +126,7 @@ So we've got:
 * a USB microphone on card 1, device 0
 * an embedded USB soundcard on card 2, device 0 (you can't guess it from output, but by unplugging everything and running again)
 
-== Playing test file to check both soundcard work correctly ==
+==  Check both soundcard work correctly ==
 Some soundcard may not work from the start.
 
 https://www.linuxquestions.org/questions/slackware-14/audioengine-hd3-usb-dac-shows-in-volume-control-but-no-audio-coming-out-4175669272/ Here]'s an example. For the sake of completeness I include a test.
@@ -168,7 +168,7 @@ The detected sample is displayed while playing, here 48Khz
 Playing WAVE 'Piano-7s-48khz.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo
 </pre>
 
-== Check default soundcard ==
+== Check default soundcard in applications ==
 Check with alsa player
 <code>aplay organ-13s-44khz.wav</code>
 
