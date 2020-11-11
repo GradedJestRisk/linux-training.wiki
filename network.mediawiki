@@ -81,7 +81,7 @@ Get and store token
 
 Build headers file
 <pre>
-echo 'Authorization: Bearer ' | cat - token.txt > headers.txt
+echo -e "Authorization: Bearer $(cat token.txt)" > headers.txt
 </pre>
 
 Make request using token
