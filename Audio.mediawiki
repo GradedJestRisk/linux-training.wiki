@@ -105,3 +105,62 @@ Modules:
 = GNOME =
 List:
 * [https://itsfoss.com/sound-switcher-indicator-ubuntu/ add switcher extension]
+
+= Multiple soundcard =
+From http://linuxmao.org/Alsa+-+g%C3%A9rer+plusieurs+cartes
+
+== Identify soundcards ==
+Use <code>aplay --list-devices</code> (Alsa play)
+<pre>
+aplay --list-devices
+**** List of PLAYBACK Hardware Devices ****
+card 0: HD3 [Audioengine HD3], device 0: USB Audio [USB Audio]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 1: Microphone [Yeti Stereo Microphone], device 0: USB Audio [USB Audio]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 2: PCH [HDA Intel PCH], device 0: CX8200 Analog [CX8200 Analog]
+</pre>
+
+So we've got:
+* an external USB soundcard on card 0, device 0
+* a USB microphone on card 1, device 0
+* an embedded USB soundcard on card 2, device 0 (you can't guess it from output, but by unplugging everything and running again)
+
+== Playing test file to check they work correctly ==
+The embedded USB soundcard works from the start, but not the external
+
+It's discussed [https://www.linuxquestions.org/questions/slackware-14/audioengine-hd3-usb-dac-shows-in-volume-control-but-no-audio-coming-out-4175669272/ here] and for the sake of example I included the test.
+
+To play sound file, we'll use <code>aplay</code>
+
+We'll tell <code>aplay></code> to send the sound to each soundcards trough a <code><SOUNDCARD>,<DEVICE></code> pattern
+<code>aplay -Dhw:<SOUNDCARD>,<DEVICE></code>, eg <code>aplay -Dhw:0,0</code> for internal USB
+
+To avoid such hassle, I used environment variable
+<pre>
+EXTERNAL_SOUNDCARD=0,0
+INTERNAL_SOUNDCARD=2,0
+</pre>
+
+Testing 44Khz standard sample rate
+<pre>
+curl https://www.kozco.com/tech/organfinale.wav > organ-13s-44khz.wav
+aplay -Dhw:$INTERNAL_SOUNDCARD organ-13s-44khz.wav
+aplay -Dhw:$EXTERNAL_SOUNDCARD organ-13s-44khz.wav
+</pre>
+
+
+Testing 48kHz sample rate
+<pre>
+curl https://www.kozco.com/tech/organfinale.wav > organ-13s-44khz.waw
+aplay -Dhw:$INTERNAL_SOUNDCARD Piano-7s-48khz.wav
+aplay -Dhw:$EXTERNAL_SOUNDCARD Piano-7s-48khz.wav
+</pre>
+
+Note: aplay <code>--rate</code> argument does NOT modify input sample rate. Rather, it overwrite detected sample rate.
+From manual
+<pre>
+For supported soundfile formats, the sampling rate, bit depth, and so forth can be automatically determined from the soundfile header.
+</pre>
