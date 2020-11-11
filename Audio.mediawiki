@@ -52,16 +52,6 @@ General:
 = Pulse =
 [ https://gavv.github.io/articles/pulseaudio-under-the-hood/ Deep dive]
 
-Glossary:
-- input hardware device (eg. microphone) is called a source
-- output hardware device (eg. loudspeaker) is called a sink
-- actual data exchange between application throught Pulse is called a stream
-
-List:
-- sink: <code>pacmd list-sink-inputs</code>
-- ingoing (sink) streams <code>list-sink-inputs</code>
-- sources: <code>pacmd list-sink-sources</code>
-
 General:
 * GUI
 ** control levels: pavucontrol (Playback tab: mute a window, change sink..)
@@ -80,6 +70,35 @@ General:
 ** as dameon: <code>pulseaudio --daemon </code> (-D)
 * if problem persists, consider ALSA
 
+== Sinks, sources, streams ==
+Glossary:
+* input hardware device (eg. microphone) is called a source
+* output hardware device (eg. loudspeaker) is called a sink
+* actual data exchange between application throught Pulse is called a stream
+
+List:
+* sink: 
+** <code>pacmd list-sink-inputs</code>
+**  <code>pactl list short sinks</code>
+* sources:
+** <code>pacmd list-sink-sources</code>
+** <code>pactl list short sources</code>
+* ingoing (sink) streams
+**  <code>list-sink-inputs</code> 
+
+Sample of <code>pactl list short sinks</code> output
+<pre>
+1	alsa_output.usb-Audioengine_Audioengine_HD3_B40020170802-00.iec958-stereo	module-alsa-card.c	s16le 2ch 48000Hz	IDLE
+2	alsa_output.usb-Blue_Microphones_Yeti_Stereo_Microphone_797_2019_09_27_71466-00.iec958-stereo	module-alsa-card.c	s16le 2ch 48000Hz	IDLE
+3	alsa_output.pci-0000_00_1f.3.analog-stereo	module-alsa-card.c	s16le 2ch 48000Hz	IDLE
+</pre>
+
+Sample of <code>pactl list short sources</code>
+<pre>
+1	alsa_output.usb-Audioengine_Audioengine_HD3_B40020170802-00.iec958-stereo.monitor	module-alsa-card.c	s16le 2ch 48000Hz	RUNNING
+2	alsa_output.usb-Blue_Microphones_Yeti_Stereo_Microphone_797_2019_09_27_71466-00.iec958-stereo.monitor	module-alsa-card.c	s16le 2ch 48000Hz	RUNNING
+</pre>
+
 == Set device ==
 
 From [https://rastating.github.io/setting-default-audio-device-in-ubuntu-18-04/ here]
@@ -91,44 +110,46 @@ List:
 
 === Output (sink) ===
 List:
-* get: <code>pactl list short sinks</code>
-<pre>
-1	alsa_output.usb-Audioengine_Audioengine_HD3_B40020170802-00.iec958-stereo	module-alsa-card.c	s16le 2ch 48000Hz	IDLE
-2	alsa_output.usb-Blue_Microphones_Yeti_Stereo_Microphone_797_2019_09_27_71466-00.iec958-stereo	module-alsa-card.c	s16le 2ch 48000Hz	IDLE
-3	alsa_output.pci-0000_00_1f.3.analog-stereo	module-alsa-card.c	s16le 2ch 48000Hz	IDLE
-</pre>
+
 * set default for current session (lost at reboot): <code>pactl set-default-sink '<SINK_NUMBER>'</code>
 
 == Default sinks and sources ==
 
 === Get ===
-<code>pacmd info | grep 'Default sink' </code>
+List:
+* default sink: <code>pacmd info | grep 'Default sink' </code>
+* default source: <code>pacmd info | grep 'Default source' </code>
 
-=== Set  ===
+=== Set ===
+
+==== Session level ====
+Set default for current session (lost at reboot): 
+* source: <code>pactl set-default-source <SOURCE_NUMBER> </code>
+* sink: <code>pactl set-default-sink '<SINK_NUMBER>'</code>
+
 See  [https://askubuntu.com/questions/71863/how-to-change-pulseaudio-sink-with-pacmd-set-default-sink-during-playback/72076#72076 here ] to change this while playing
 
-Steps:
-* get input/output number using 
-** <code>pactl list short sinks</code>
-** <code>pactl list short sources</code>
+==== System level ====
+Edit system-wide pulse configuration <code>sudo vi /etc/pulse/default.pa</code>
 
-* edit system-wide pulse configuratin <code>sudo vi /etc/pulse/default.pa</code>
-
-* uncomment the following lines
+Uncomment the following lines
 <pre>
 ### Make some devices default
 #set-default-sink output
 #set-default-source input
 </pre>
 
-* replace output/input by their values
+Replace output/input by their values
 <pre>
 ### Make some devices default
 set-default-sink 1
 set-default-source 2
 </pre>
-* delete user pulse config  <code> rm -rf ~/.config/pulse</code>
-* reboot
+
+
+Delete user pulse config  <code> rm -rf ~/.config/pulse</code>
+
+Reboot
 
 == Modules ==
 
