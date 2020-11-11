@@ -54,6 +54,8 @@ Bus 001 Device 012: ID 046a:0076 Cherry GmbH
 Bus 001 Device 007: ID 046d:0892 Logitech, Inc. OrbiCam
 // A microphone
 Bus 001 Device 004: ID b58e:9e84 Blue Microphones Yeti Stereo Microphone
+// Masqueraded  Audio DAC (AudioEngine HD3)
+Bus 001 Device 016: ID 0a12:1243 Cambridge Silicon Radio, Ltd USB Receiver
 (..)
 </pre>
 
