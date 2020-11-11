@@ -241,8 +241,8 @@ play organ-13s-44khz.wav
 </pre>
 
 Check on browser (Firefox / Chrome / Chromium behaviour vary)
-- local file https://29a.ch/timestretch/
-- remote file https://www.youtube.com/watch?v=0HrHuLa7y1E
+* local file https://29a.ch/timestretch/
+* remote file https://www.youtube.com/watch?v=0HrHuLa7y1E
 
 You can alter output on browser (or nay application) if needed with Pulse Audio control, section "Playback"
 <code>pavucontrol</code>
