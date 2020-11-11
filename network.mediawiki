@@ -12,7 +12,25 @@ List:
 
 == curl ==
 
-=== PUT ===
+=== Get and save data ===
+<code> curl --request GET  http://httpbin.org/get > response.json</code>
+
+<code> response.json</code>
+<pre>
+{
+  "args": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Host": "httpbin.org", 
+    "User-Agent": "curl/7.68.0", 
+    "X-Amzn-Trace-Id": "Root=1-5fabfe89-5d7010b37c48e02f34fe140d"
+  }, 
+  "origin": "81.254.35.63", 
+  "url": "http://httpbin.org/get"
+}
+</pre>
+
+=== Send data in payload ===
 
 Example in JSON
 <pre>
@@ -29,6 +47,49 @@ curl --header "Content-Type: text/xml" \
   --data-binary "@path/to/file" \
   http://httpbin.org/put
 </pre>
+
+
+=== Store return value in variable ===
+
+An example to provide token in request
+
+Get token
+<pre>
+TOKEN=$(curl  \
+  --request POST  \
+  --data "grant_type=password&username=sco.admin%40example.net&password=pix123&scope=pix-orga" \
+  http://localhost:3000/api/token |  jq --raw-output .access_token) 
+</pre>
+
+Make request using token (not working, why ?)
+<pre>
+curl --header "Authorization: Bearer $(TOKEN)" http://localhost:3000/api/users/me
+</pre>
+
+=== Read headers in file  ===
+
+An example to store token
+
+Get and store token
+
+<pre>
+ curl  \                                                                          
+  --request POST  \
+  --data "grant_type=password&username=sco.admin%40example.net&password=pix123&scope=pix-orga" \
+  http://localhost:3000/api/token |  jq --raw-output .access_token > token.txt
+</pre>
+
+Build headers file
+<pre>
+echo 'Authorization: Bearer ' | cat - token.txt > headers.txt
+</pre>
+
+Make request using token
+
+<pre>
+curl --header "@./headers.txt" http://localhost:3000/api/users/me | jq .
+</pre>
+
 
 == httpie ==
 
