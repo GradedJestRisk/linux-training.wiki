@@ -3,6 +3,29 @@ If you need audio editing, you need a:
 * real-time kernel;
 * using JACK instead of PulseAUdio.
 
+To listed sound devices, including:
+- embeded soundcard (here Intel) 
+- USB microphone (here, Yeti) 
+- external soundcard (here, AudioEngine)
+
+<code>sudo lshw -class multimedia</code>
+
+<pre>
+[sudo] password for topi: 
+  *-usb:0                   
+       description: Audio device
+       product: Yeti Stereo Microphone
+       physical id: 3
+  *-usb:0
+       description: Audio device
+       product: Audioengine HD3
+       physical id: 2
+  *-multimedia
+       description: Audio device
+       product: Sunrise Point-LP HD Audio
+       physical id: 1f.3
+</pre>
+
 = ALSA =
 ALSA: Advanced Linux Sound Architecture, API for sound card device drivers
 The sound servers PulseAudio work on top of ALSA and implements sound card device drivers.
@@ -11,9 +34,11 @@ The sound servers PulseAudio work on top of ALSA and implements sound card devic
 
 General:
 * restart: <code>sudo alsa force-reload </code>
+* sound levlel countrol: <code>alsamixer</colde> 
 
 = Pulse =
 General:
+* get 
 * GUI is pavucontrol : you can mute a window in Playback tab
 * config file are:
 ** system-wide: <code>/etc/pulse/default.pa</code>
