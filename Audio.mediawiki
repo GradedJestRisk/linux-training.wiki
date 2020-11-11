@@ -34,7 +34,11 @@ The sound servers PulseAudio work on top of ALSA and implements sound card devic
 
 General:
 * restart: <code>sudo alsa force-reload </code>
-* sound levlel countrol: <code>alsamixer</colde> 
+* sound levlel countrol: <code>alsamixer</code> 
+
+List
+* sudo alsaconf
+
 
 = Pulse =
 General:
