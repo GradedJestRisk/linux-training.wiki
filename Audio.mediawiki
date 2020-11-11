@@ -106,7 +106,6 @@ List:
 * [https://itsfoss.com/sound-switcher-indicator-ubuntu/ add switcher extension]
 
 = Multiple soundcard =
-From http://linuxmao.org/Alsa+-+g%C3%A9rer+plusieurs+cartes
 
 == Identify soundcards ==
 Use <code>aplay --list-devices</code> (Alsa play)
@@ -128,11 +127,11 @@ So we've got:
 * an embedded USB soundcard on card 2, device 0 (you can't guess it from output, but by unplugging everything and running again)
 
 == Playing test file to check both soundcard work correctly ==
-The embedded USB soundcard works from the start, but not the external
+Some soundcard may not work from the start.
 
-It's discussed [https://www.linuxquestions.org/questions/slackware-14/audioengine-hd3-usb-dac-shows-in-volume-control-but-no-audio-coming-out-4175669272/ here] and for the sake of example I included the test.
+https://www.linuxquestions.org/questions/slackware-14/audioengine-hd3-usb-dac-shows-in-volume-control-but-no-audio-coming-out-4175669272/ Here]'s an example. For the sake of completeness I include a test.
 
-To play sound file, we'll use <code>aplay</code>
+To play sound file, we'll use ALSA playback tool <code>aplay</code>
 
 We'll tell <code>aplay></code> to send the sound to each soundcards trough a <code><SOUNDCARD>,<DEVICE></code> pattern
 <code>aplay -Dhw:<SOUNDCARD>,<DEVICE></code>, eg <code>aplay -Dhw:0,0</code> for internal USB
