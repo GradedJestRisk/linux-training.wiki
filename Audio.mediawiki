@@ -125,13 +125,21 @@ List:
 === Set ===
 
 ==== Session level ====
+
+===== CLI =====
 Set default for current session (lost at reboot): 
 * source: <code>pactl set-default-source <SOURCE_NUMBER> </code>
 * sink: <code>pactl set-default-sink '<SINK_NUMBER>'</code>
 
-See  [https://askubuntu.com/questions/71863/how-to-change-pulseaudio-sink-with-pacmd-set-default-sink-during-playback/72076#72076 here ] to change this while playing
+See  https://askubuntu.com/questions/71863/how-to-change-pulseaudio-sink-with-pacmd-set-default-sink-during-playback/72076#72076 here ] to change this while playing
 
-If you're using GNOME, here's [https://itsfoss.com/sound-switcher-indicator-ubuntu/ desktop switcher]
+===== GUI =====
+
+Application "Pulse Audio Volume Control" (<code>pavucontrol</code>:)
+- default: section Output, check "Fallback"
+- current application: section "Playback"
+
+[https://itsfoss.com/sound-switcher-indicator-ubuntu/ Desktop switcher]
 
 ==== System level ====
 Edit system-wide pulse configuration <code>sudo vi /etc/pulse/default.pa</code>
@@ -230,6 +238,7 @@ Playing WAVE 'Piano-7s-48khz.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, 
 </pre>
 
 == Check default soundcard in applications ==
+
 Check with alsa player
 <code>aplay organ-13s-44khz.wav</code>
 
@@ -243,5 +252,4 @@ Check on browser (Firefox / Chrome / Chromium behaviour vary)
 * local file https://29a.ch/timestretch/
 * remote file https://www.youtube.com/watch?v=0HrHuLa7y1E
 
-You can alter output on browser (or nay application) if needed with Pulse Audio control, section "Playback"
-<code>pavucontrol</code>
+To change, see Pulse / Sinks and sources 
