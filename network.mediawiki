@@ -1,3 +1,4 @@
+= Overview =
 List:
 * get list of opened ports <code>sudo lsof -i -P -n | grep LISTEN</code>
 * kill process listening on specific port <code>lsof -ti tcp:<PORT> | xargs kill</code>
@@ -6,6 +7,31 @@ List:
 * export port through ngrok: <code>./ngrok http 80</code>
 * get domain details <code>whois <DOMAIN> </code>
 * get DNS details <code>host -v <DOMAIN> </code>
+
+= send HTTP request =
+
+== curl ==
+
+=== PUT ===
+
+Example in JSON
+<pre>
+curl --header "Content-Type: application/json" \
+  --request PUT \
+  --data '{"username":"xyz","password":"xyz"}' \
+  http://httpbin.org/put
+</pre>
+
+Reading from file
+<pre>
+curl --header "Content-Type: text/xml" \
+  --request PUT \
+  --data-binary "@path/to/file" \
+  http://httpbin.org/put
+</pre>
+
+== httpie ==
+
 
 = sniff local calls to outside =
 
@@ -41,13 +67,3 @@ Content-Length: 35
 </pre>
 
 
-= curl =
-
-== PUT ==
-JSON
-<pre>
-curl --header "Content-Type: application/json" \
-  --request PUT \
-  --data '{"username":"xyz","password":"xyz"}' \
-  http://httpbin.org/put
-</pre>
