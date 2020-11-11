@@ -36,6 +36,18 @@ ________________________________________________________________________________
 (...)
 </pre>
 
+= PCI only =
+<code>lspci</code>
+<pre>
+// an embedded graphic card
+00:02.0 VGA compatible controller: Intel Corporation UHD Graphics 620 (rev 07)
+// an embedded audio card
+00:1f.3 Audio device: Intel Corporation Sunrise Point-LP HD Audio (rev 21)
+// an embedded ethernet controller
+00:1f.6 Ethernet controller: Intel Corporation Ethernet Connection (4) I219-V (rev 21)
+(..)
+</pre>
+
 = USB only =
 <code>lsusb</code>
 
