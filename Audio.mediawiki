@@ -191,7 +191,7 @@ So we've got:
 ==  Check both soundcard work correctly ==
 Some soundcard may not work from the start.
 
-https://www.linuxquestions.org/questions/slackware-14/audioengine-hd3-usb-dac-shows-in-volume-control-but-no-audio-coming-out-4175669272/ Here]'s an example. For the sake of completeness I include a test.
+[https://www.linuxquestions.org/questions/slackware-14/audioengine-hd3-usb-dac-shows-in-volume-control-but-no-audio-coming-out-4175669272/ Here]'s an example. For the sake of completeness I include a test.
 
 To play sound file, we'll use ALSA playback tool <code>aplay</code>
 
