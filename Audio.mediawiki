@@ -34,10 +34,9 @@ The sound servers PulseAudio work on top of ALSA and implements sound card devic
 
 General:
 * restart: <code>sudo alsa force-reload </code>
-* sound levlel countrol: <code>alsamixer</code> 
-
-List
-* sudo alsaconf
+* play file: <code>aplay <FILE></code> 
+* sound level control: <code>alsamixer</code> 
+* get driver <code>vi /proc/asound/oss/sndstat</code>
 
 
 = Pulse =
@@ -164,3 +163,11 @@ From manual
 <pre>
 For supported soundfile formats, the sampling rate, bit depth, and so forth can be automatically determined from the soundfile header.
 </pre>
+
+The detected sample is displayed while playing, here 48Khz
+<pre>
+Playing WAVE 'Piano-7s-48khz.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo
+</pre>
+
+
+
