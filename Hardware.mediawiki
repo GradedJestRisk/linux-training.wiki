@@ -1,6 +1,11 @@
-List 
-- pretty-print system overview : <code>inxi -SM </code> (**S**ystem **M**achine)
+=Overview =
+Pretty-print system overview : <code>inxi <CATEGORIES></code> 
 
+Categories:
+* System : S
+* Machine: M
+
+<code>inxi -SM </code> 
 <pre>
 System:    Host: OCTO-TOPI Kernel: 5.9.6-050906-generic x86_64 bits: 64 Desktop: N/A Distro: Ubuntu 20.10 (Groovy Gorilla) 
 Machine:   Type: Laptop System: HP product: HP EliteBook 850 G5 v: N/A serial: <superuser/root required> 
@@ -8,10 +13,13 @@ Machine:   Type: Laptop System: HP product: HP EliteBook 850 G5 v: N/A serial: <
            date: 07/18/2018 
 </pre>
 
-- list devices (internal & external) : <code>sudo lshw -short></code> (**L**i**s**ter **H**ard**w**are)
+= Devices =
+List devices (internal & external) : <code>sudo lshw -short></code> 
+Lister Hardware
+
 <pre>
 H/W path               Device           Class          Description
-==================================================================
+______________________________________________________________________________________________
                                         system         HP EliteBook 850 G5 (3JX18EA#ABF)
 /0                                      bus            83B2
 /0/1                                    memory         64KiB BIOS
@@ -27,3 +35,25 @@ H/W path               Device           Class          Description
 /0/100/14/0/1/4/2                       multimedia     Audioengine HD3
 (...)
 </pre>
+
+= USB only =
+<code>lsusb</code>
+
+<pre>
+Bus 004 Device 002: ID 2109:0817 VIA Labs, Inc. USB3.0 Hub             
+Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+(..)
+// Embedded Bluetooth, USB internal ?
+Bus 001 Device 008: ID 8087:0a2b Intel Corp. Bluetooth wireless interface
+(..)
+// A mouse wireless dongle
+Bus 001 Device 003: ID 046d:c52b Logitech, Inc. Unifying Receiver
+// A keyboard 
+Bus 001 Device 012: ID 046a:0076 Cherry GmbH 
+// A webcam
+Bus 001 Device 007: ID 046d:0892 Logitech, Inc. OrbiCam
+// A microphone
+Bus 001 Device 004: ID b58e:9e84 Blue Microphones Yeti Stereo Microphone
+(..)
+</pre>
+
