@@ -127,7 +127,7 @@ So we've got:
 * a USB microphone on card 1, device 0
 * an embedded USB soundcard on card 2, device 0 (you can't guess it from output, but by unplugging everything and running again)
 
-== Playing test file to check they work correctly ==
+== Playing test file to check both soundcard work correctly ==
 The embedded USB soundcard works from the start, but not the external
 
 It's discussed [https://www.linuxquestions.org/questions/slackware-14/audioengine-hd3-usb-dac-shows-in-volume-control-but-no-audio-coming-out-4175669272/ here] and for the sake of example I included the test.
@@ -169,5 +169,19 @@ The detected sample is displayed while playing, here 48Khz
 Playing WAVE 'Piano-7s-48khz.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo
 </pre>
 
+== Check default soundcard ==
+Check with alsa player
+<code>aplay organ-13s-44khz.wav</code>
 
+Check with external player
+<pre>
+sudo apt install sox    
+play organ-13s-44khz.wav
+</pre>
 
+Check on browser (Firefox / Chrome / Chromium behaviour vary)
+- local file https://29a.ch/timestretch/
+- remote file https://www.youtube.com/watch?v=0HrHuLa7y1E
+
+You can alter output on browser (or nay application) if needed with Pulse Audio control, section "Playback"
+<code>pavucontrol</code>
