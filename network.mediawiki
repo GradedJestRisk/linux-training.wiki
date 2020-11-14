@@ -32,6 +32,7 @@ List:
 
 === Send data in payload ===
 
+==== Literal ====
 Example in JSON
 <pre>
 curl --header "Content-Type: application/json" \
@@ -40,7 +41,8 @@ curl --header "Content-Type: application/json" \
   http://httpbin.org/put
 </pre>
 
-Reading from file
+==== From file ====
+Use <code>--data-binary</code>, using <code>@</code> metacharacter to specify file location
 <pre>
 curl --header "Content-Type: text/xml" \
   --request PUT \
@@ -48,6 +50,13 @@ curl --header "Content-Type: text/xml" \
   http://httpbin.org/put
 </pre>
 
+==== Summary ====
+To send:
+* with URL encoding: <code>--data-urlencode</code>
+* a form <code>application/x-www-form-urlencoded</code>: 
+** file  allowed : <code>--data</code> or <code>--data-ascii</code>
+** file not allowed: <code>--data-raw</code>
+* with no processing (file allowed): <code>--data-binary </code>
 
 === Store return value in variable ===
 
