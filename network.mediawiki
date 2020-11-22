@@ -99,6 +99,11 @@ Make request using token
 curl --header "@./headers.txt" http://localhost:3000/api/users/me | jq .
 </pre>
 
+=== Get ===
+List response:
+- HTTP code <code>-w "%{http_code}" </code>
+- headers <code> -D - </code>
+
 
 == httpie ==
 
