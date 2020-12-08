@@ -12,7 +12,12 @@ List:
 
 == curl ==
 
-=== Get and save data ===
+=== Make many request ===
+Send request each second and show result (you can switch to 100 ms interval using <code>0.1</code>
+
+<code>watch -n 1 curl http://httpbin.org/get</code>
+
+=== Save output ===
 <code> curl --request GET  http://httpbin.org/get > response.json</code>
 
 <code> response.json</code>
