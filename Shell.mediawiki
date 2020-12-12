@@ -18,3 +18,18 @@ Test framework for shell:
 Craft:
 * consider using [http://redsymbol.net/articles/unofficial-bash-strict-mode/ strict mode]
 * use [https://google.github.io/styleguide/shellguide.html best practice]
+
+
+Shortcut with Ctrl:
+* cancel Y
+* interrupt current command C
+* clear the line
+** up to the beginning: U 
+** forward (right): K
+** downward (left): W
+** several strokes: E U / A K
+* go to
+** beginning of the line: A
+** end of the line: E
+* clear screen (prompt): L
+
