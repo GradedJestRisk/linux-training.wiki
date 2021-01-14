@@ -2,8 +2,8 @@
 
 == Log ==
 Log process calls
-* [https://fabianlee.org/2018/12/02/ubuntu-auditing-sudo-commands-and-forwarding-audit-logs-using-syslog/ ]
-* [https://unix.stackexchange.com/questions/84847/is-there-an-easy-way-to-log-all-commands-executed-including-command-line-argume]
+* [https://fabianlee.org/2018/12/02/ubuntu-auditing-sudo-commands-and-forwarding-audit-logs-using-syslog/ A version]
+* [https://unix.stackexchange.com/questions/84847/is-there-an-easy-way-to-log-all-commands-executed-including-command-line-argume Another]
 
 == Start ==
 Background/Foreground:
@@ -20,3 +20,24 @@ List:
 * force, using process ID <code>kill -9 <PID</code>
 * using process name: <code> pkill '<PROCESS_NAME'</code>
 * interactive mode (fabulous kill): <code>fkill</code> [https://github.com/sindresorhus/fkill install]
+
+= Inter-process communication (IPC) = 
+
+== Signals ==
+
+=== Basics ===
+A signal is an asynchronous notification sent to a process or to a specific thread within the same process to notify it of an event.
+If the process has previously registered a signal handler, that routine is executed. Otherwise, the default signal handler is executed. 
+Signals are similar to interrupts, the difference being that 
+* interrupts are mediated by the processor and handled by the kernel
+* signals are mediated by the kernel (possibly via system calls) and handled by processes
+
+[https://en.wikipedia.org/wiki/Signal_(IPC) WP]
+
+=== List ===
+
+List:
+* Triggered by / Name / Code
+* a user wishes to interrupt the process (Ctrl-C) / INTerruption / SIGINT 
+* ? wishes to terminate the process (Ctrl-C) / TERmination / SIGTERM (SIGINT is nearly identical to SIGTERM)
+* terminate immediately  / KILL the process / SIGKILL (cannot be caught or ignored)
