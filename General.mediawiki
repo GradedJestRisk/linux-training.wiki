@@ -53,6 +53,7 @@ List:
 Overview:
 * list last 5 modified files <code>ls -ltr | tail -5</code>
 * get total size of files in directory matchin pattern <code>  du -csh *temp* | tail -1 | cut -f 1 </code>
+* use [https://github.com/Peltoche/lsd#config-file-content config file] for ls
 
 
 = Processes =
