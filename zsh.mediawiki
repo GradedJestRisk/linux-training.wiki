@@ -81,3 +81,4 @@ To dig:
 * https://blog.carbonfive.com/writing-zsh-themes-a-quickref/
 * https://github.com/ohmyzsh/ohmyzsh/blob/76c7bd57c332b3d9231dc2c6167f3c5d3e56e110/lib/git.zsh
 * https://koerbitz.me/posts/Let-Your-Prompt-Tell-You-When-To-Pull.html
+* https://gist.github.com/vergenzt/33a45a9a9218b38bd4bf
