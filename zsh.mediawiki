@@ -55,7 +55,10 @@ alias npmI='npm init --yes'
 Reload all <code> zsh </code>
 
 == theme ==
-Look for 
+
+|https://github.com/ohmyzsh/ohmyzsh/wiki/Themes An overview by screenshots]
+
+A selection
 * [https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/af-magic.zsh-theme af-magic]
 * [https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/bira.zsh-theme bira]
 
