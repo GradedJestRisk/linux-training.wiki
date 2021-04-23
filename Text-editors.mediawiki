@@ -1,15 +1,24 @@
-=General=
+= General =
+
+List
+* cat: bare metal
+* [https://github.com/sharkdp/bat/ bat]: cat with color 
+* vi
+
+== vi ==
+
+== General ==
 [http://vim.wikia.com/wiki/ Wiki]
 Configuration file: <code> ~/.vimrc </code>
 
-=Display=
+==Display==
 Overview
 * show special character <code> :set list </code>
 * hide special character <code> :set nolist </code>
 * show line number <code> :set number </code>
 * hide line number <code> :set nolist </code>
 
-==Spaces / Tabs==
+===Spaces / Tabs===
 Overview:
 * use spaces insted of tabs 
 ** existing code  <code> : retab </code>
