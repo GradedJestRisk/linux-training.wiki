@@ -35,8 +35,10 @@ Text:
 * copy: Shift Ctrl C or mouse selection
 * paste: Shift Ctrl C or mouse middle button
 
+
 = Terminator =
 Config file: <code> /home/<USER>/.config/terminator </code>
+
 == shortcuts ==
 [https://github.com/spabinger/terminator-cheat-sheet cheat sheet]
 
@@ -57,6 +59,39 @@ List:
   [[default]]
     scrollback_infinite = True
 </pre>
+
+
+Create layout using yaml [https://pypi.org/project/terminator-layout-builder/ here]
+
+== run command on startup ==
+
+Create a layout with custom command, then 
+- to launch it, run <code>terminator -l <LAYOUT_NAME></code>
+- set it as the default layout
+
+If you need to interrupt custom command without closing the terminal, see [https://amir.rachum.com/blog/2015/11/28/terminator-multiple-custom-commands/ here]
+
+Add to zshrc
+<pre>
+echo $INIT_CMD
+if [ ! -z "$INIT_CMD" ]; then
+    OLD_IFS=$IFS
+    setopt shwordsplit
+    IFS=';'
+    for cmd in $INIT_CMD; do
+        print -s "$cmd"  # add to history
+        eval $cmd
+    done
+    unset INIT_CMD
+    IFS=$OLD_IFS
+fi
+</pre>
+
+Change your custom command to 
+<pre>
+env INIT_CMD="put your command here" zsh
+</pre>
+
 
 = Tilix =
 [https://gnunn1.github.io/tilix-web/ See here]
