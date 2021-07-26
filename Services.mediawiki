@@ -31,6 +31,8 @@ Deactivate:
 * on next startup: <code>sudo systemctl disable <SERVICE_NAME></code>
 * forever: <code></code>
 
+Warning: Postgresql will recreate a service at startup based on <code>start.conf</code> file, so you need to alter this one instead
+of using systemctl [https://dba.stackexchange.com/questions/31210/preventing-postgresql-from-starting-on-boot-in-ubuntu/31239 see here]
 
 Activate:
 * in this session:  <code>sudo systemctl start <SERVICE_NAME></code>
