@@ -1,6 +1,4 @@
 = Services =
-List:
-* [https://www.linode.com/docs/quick-answers/linux/start-service-at-boot/ create a service]
 
 == Status ==
 Get all services: <code>sudo systemctl status</code>
@@ -26,16 +24,19 @@ Get log:
 * get service log: <code> journalctl -u <SERVICE_NAME> -b </code>, eg. <code> journalctl -u snap.docker.dockerd.service -b </code>
 * get list on fs: <code>/etc/systemd/system/multi-user.target.wants/<SERVICE-NAME></code>, eg. <code> snap.docker.dockerd.service </code>
 
-= Activate/Deactivate =
+== Activate/Deactivate ==
 
 Deactivate: 
-- in this session: <code>sudo systemctl stop <SERVICE_NAME></code>, eg <code>sudo systemctl stop postgresql@12-main </code>
-- on next startup: <code>sudo systemctl disable <SERVICE_NAME></code>
-- forever: <code></code>
+* in this session: <code>sudo systemctl stop <SERVICE_NAME></code>, eg <code>sudo systemctl stop postgresql@12-main </code>
+* on next startup: <code>sudo systemctl disable <SERVICE_NAME></code>
+* forever: <code></code>
 
 
 Activate:
-- in this session:  <code>sudo systemctl start <SERVICE_NAME></code>
-- on next startup: <code> sudo systemctl enable <SERVICE-NAME> </code>
+* in this session:  <code>sudo systemctl start <SERVICE_NAME></code>
+* on next startup: <code> sudo systemctl enable <SERVICE-NAME> </code>
 
 [https://www.digitalocean.com/community/tutorials/how-to-configure-a-linux-service-to-start-automatically-after-a-crash-or-reboot-part-1-practical-examples More on service restart]
+
+== Create your own service ==
+[https://www.linode.com/docs/quick-answers/linux/start-service-at-boot/ create a service]
