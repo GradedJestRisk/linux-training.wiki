@@ -1,0 +1,41 @@
+= Services =
+List:
+* [https://www.linode.com/docs/quick-answers/linux/start-service-at-boot/ create a service]
+
+== Status ==
+Get all services: <code>sudo systemctl status</code>
+
+Search service: <code> systemctl status | grep <SERVICE_NAME> </code>, will give you <SERVICE_NAME>.service
+
+Eg. <code> systemctl status | grep clam </code>
+<pre>
+             ├─clamav-daemon.service 
+             │ └─1646 /usr/sbin/clamd --foreground=true
+             ├─clamav-freshclam.service 
+             │ └─2301 /usr/bin/freshclam -d --foreground=true
+
+</pre>
+
+You have 2 services:
+* clamav-clamd
+* clamav-freshclam
+
+Get a service'status: <code> systemctl status <SERVICE_NAME> </code>
+
+Get log:
+* get service log: <code> journalctl -u <SERVICE_NAME> -b </code>, eg. <code> journalctl -u snap.docker.dockerd.service -b </code>
+* get list on fs: <code>/etc/systemd/system/multi-user.target.wants/<SERVICE-NAME></code>, eg. <code> snap.docker.dockerd.service </code>
+
+= Activate/Deactivate =
+
+Deactivate: 
+- in this session: <code>sudo systemctl stop <SERVICE_NAME></code>, eg <code>sudo systemctl stop postgresql@12-main </code>
+- on next startup: <code>sudo systemctl disable <SERVICE_NAME></code>
+- forever: <code></code>
+
+
+Activate:
+- in this session:  <code>sudo systemctl start <SERVICE_NAME></code>
+- on next startup: <code> sudo systemctl enable <SERVICE-NAME> </code>
+
+[https://www.digitalocean.com/community/tutorials/how-to-configure-a-linux-service-to-start-automatically-after-a-crash-or-reboot-part-1-practical-examples More on service restart]
