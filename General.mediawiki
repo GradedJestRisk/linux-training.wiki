@@ -39,15 +39,6 @@ Comment=Password manager
 
 </pre>
 
-= Services =
-List:
-* [https://www.linode.com/docs/quick-answers/linux/start-service-at-boot/ create a service]
-* get service : <code> systemctl | grep <SERVICE_NAME> </code>, eg. <code> systemctl | grep snap.docker </code>
-* get service log: <code> journalctl -u <SERVICE_NAME> -b </code>, eg. <code> journalctl -u snap.docker.dockerd.service -b </code>
-* get list on fs: <code>/etc/systemd/system/multi-user.target.wants/<SERVICE-NAME></code>, eg. <code> snap.docker.dockerd.service </code>
-* make service start on startup: <code> sudo systemctl enable <SERVICE-NAME> </code>
-
-[https://www.digitalocean.com/community/tutorials/how-to-configure-a-linux-service-to-start-automatically-after-a-crash-or-reboot-part-1-practical-examples More on service restart]
 
 = Folder =
 Overview:
@@ -66,3 +57,6 @@ User initialization scripts:
 * main in Ubuntu: <code>’~/.profile`</code>
 * system-wide environment variables <code> /etc/environment </code>
 * all: <code> echo exit | strace bash -li |& less | grep '^open' </code> <br/>
+
+= Quotas =
+[http://danielzhou82.github.io/blog/2014/09/30/on-the-confusing-ulimit/ ulimit]
