@@ -14,3 +14,6 @@ List:
 * zsh pluhin
 
 [Here](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/dotenv)
+
+## fish
+Use (set -U)[http://fishshell.com/docs/current/cmds/set.html]
