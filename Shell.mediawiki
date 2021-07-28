@@ -13,8 +13,22 @@ List:
 
 List:
 * get current interactive shell:
-** <code>echo $0</code>
-** <code> ps -p "$$" </code>
+** <code> echo $0 </code>
+** <code> ps --pid "$$" </code>
+* get parent shells: <code>ps -o pid,cmd  --forest</code>
+<pre>
+$ ps -o pid,cmd  --forest
+    PID CMD
+   5357 /usr/bin/zsh
+  17522  \_ zsh -i
+  20461      \_ bash
+  20781          \_ ps -o pid,cmd --forest
+  18106 zsh -i
+
+</pre>
+
+Configuration
+* get installed shells <code>cat /etc/shells</code>
 * get default shell: <code> echo "$SHELL" </code>
 * change default shell: <code> chsh </code>
 
