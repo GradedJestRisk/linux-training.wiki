@@ -1,24 +1,69 @@
-Shell Name Abbreviations:
-* sh - Bourne Shell
+= Shells=
+
+List:
+* [https://en.wikipedia.org/wiki/Almquist_shell] ash - Almquist Shell 
 * [https://github.com/GradedJestRisk/linux-training/wiki/bash bash] - Bourne-Again Shell
 * csh - C-Shell
 * ksh - Korn Shell
-* tcsh - see "THE T IN TCSH" in the manual
+* [https://en.wikipedia.org/wiki/Almquist_shell#dash dash] - Debian Almquist Shell (from ash)
+* sh - Bourne Shell
 * [https://github.com/GradedJestRisk/linux-training/wiki/zsh zsh] -  Zhong Shao Shell
 
+= Which shell =
+
 List:
-* get current shell: <code> ps -p "$$" </code>
+* get current interactive shell:
+** <code>echo $0</code>
+** <code> ps -p "$$" </code>
 * get default shell: <code> echo "$SHELL" </code>
 * change default shell: <code> chsh </code>
+
+= Mode = 
+
+Shell can run in:
+* interactive mode, so that user can tell dynamically which script to run: <code>bash -i</code>
+* non-interactive mode, to execute a single script (which can ask for user input): <code>bash -c 'echo Hello, world!'</code>
+
+Each shell runs in a process
+<pre>
+❯ printf "Process %d is running %s" $$ $0
+Process 5357 is running zsh%    
+
+❯ zsh -i
+❯ printf "Process %d is running %s" $$ $0
+Process 17522 is running zsh%                                                                                          ❯ echo $@
+
+❯ bash -c 'printf "Process %d is running %s" $$ $0
+Process 15338 is running bash%   
+</pre>
+
+= Portability =
+POSIX is a standard for shell. dash aims at POSIX-compliance.
+To check your script compatibility, run your script with shellcheck
+<code>shellcheck --shell=dash ./myscript.sh</code>
+
+<blockquote>
+Unfortunately, 'portable' is usually a stronger requirement than 'POSIX-compliant' for shell scripts. 
+That is, writing something that runs on any POSIX shell isn't too hard, but getting it to run on any real-world shell is harder.
+</blockquote>
+From [https://unix.stackexchange.com/questions/48786/how-can-i-test-for-posix-compliance-of-shell-scripts here]
+
+POSIX non-compliant:
+- fish
+
+= Test =
 
 Test framework for shell:
 * [https://github.com/bats-core/bats-core bats]
 * [https://github.com/kward/shunit2 shunit2]
 
-Craft:
+= craft=
+List:
 * consider using [http://redsymbol.net/articles/unofficial-bash-strict-mode/ strict mode]
 * use [https://google.github.io/styleguide/shellguide.html best practice]
+* lint with <code>spellcheck</code>
 
+= Shortcut=
 
 Shortcut with Ctrl:
 * cancel Y
