@@ -2,7 +2,7 @@
 
 List:
 * [https://en.wikipedia.org/wiki/Almquist_shell] ash - Almquist Shell 
-* [https://github.com/GradedJestRisk/linux-training/wiki/bash bash] - Bourne-Again Shell
+* [https://github.com/GradedJestRisk/linux-training/wiki/bash bash] - Bourne-Again Shell (a born-again Bourne shell)
 * csh - C-Shell
 * ksh - Korn Shell
 * [https://en.wikipedia.org/wiki/Almquist_shell#dash dash] - Debian Almquist Shell (from ash)
@@ -29,7 +29,8 @@ $ ps -o pid,cmd  --forest
 
 Configuration
 * get installed shells <code>cat /etc/shells</code>
-* get default shell: <code> echo "$SHELL" </code>
+* get default non-interactive shell <code> ls -ltr /bin/sh</code>
+* get default interactive shell: <code> echo "$SHELL" </code>
 * change default shell: <code> chsh </code>
 
 = Mode = 
