@@ -2,14 +2,14 @@
 
 == Overview ==
 List:
-* get installed
-** get installed
-*** get all installed packages <code> apt list --installed </code>
-*** check if package is installed <code> apt list --installed <APPLICATION_NAME> </code>
-*** get installed version <code> apt-get policy <APPLICATION_NAME> </code>
+* list installed
+** get all installed packages <code> apt list --installed </code>
+** check if package is installed <code> apt list --installed <APPLICATION_NAME> </code>
+** get installed version <code> apt-get policy <APPLICATION_NAME> </code>
+* search candidate
+** search a package <code> apt-cache search <PACKAGE_PARTIAL_NAME> </code>
 * install
 ** fetch all updates  <code> apt-get update </code>
-** search a package <code> apt-cache search <PACKAGE_PARTIAL_NAME> </code>
 ** install: <code> sudo apt-get install <APPLICATION_NAME> </code>
 * upgrade
 ** fetch all updates  <code> apt-get update </code>
