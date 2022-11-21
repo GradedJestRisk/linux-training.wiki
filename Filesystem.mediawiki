@@ -118,7 +118,9 @@ List:
 ** cp
 *** create folder: "sudo mkdir $HOME/backup/2022-11-21"
 *** copy directory tree: "sudo cp --recursive $HOME/data $HOME/backup/2022-11-21"
+*** monitor with glances
 ** give user access to files (current owner is root)
+*** easy: "chown username $HOME/backup"
 *** read/write for everyone: "chmod --recursive a=rw $HOME/backup/2022-11-21"
 *** read/write for specific user: "setfacl --recursive -m u:username:rwx $HOME/backup/2022-11-21"
 ** tar https://docstore.mik.ua/orelly/unix3/upt/ch10_13.htm
