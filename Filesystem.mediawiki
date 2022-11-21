@@ -115,9 +115,11 @@ List:
 ** mount read/write for ?: "sudo mount --types auto --options rw /dev/sdd1 $HOME/backup"
 ** try writing a file: "touch $HOME/backup/test"
 * copy files
-** create folder: "sudo mkdir $HOME/backup/2022-11-21"
-** copy directory tree: "sudo cp --recursive $HOME/data $HOME/backup/2022-11-21"
-* give user access to files (current owner is root)
-** read/write for everyone: "chmod --recursive a=rw $HOME/backup/2022-11-21"
-** read/write for specific user: "setfacl --recursive -m u:username:rwx $HOME/backup/2022-11-21"
-* add rsync
+** cp
+*** create folder: "sudo mkdir $HOME/backup/2022-11-21"
+*** copy directory tree: "sudo cp --recursive $HOME/data $HOME/backup/2022-11-21"
+** give user access to files (current owner is root)
+*** read/write for everyone: "chmod --recursive a=rw $HOME/backup/2022-11-21"
+*** read/write for specific user: "setfacl --recursive -m u:username:rwx $HOME/backup/2022-11-21"
+** tar https://docstore.mik.ua/orelly/unix3/upt/ch10_13.htm
+** rsync
