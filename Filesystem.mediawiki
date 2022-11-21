@@ -92,11 +92,32 @@ Gives
 
 = Backup =
 
+https://phoenixnap.com/kb/linux-create-partition
 
 List:
+* identity your device, eg. sdd
+* create partition table on device
+** "sudo parted"
+** select device: "select /dev/sdd"
+** check for existing partition: "print"
+** if any partition, remove it using its number: "rm 1"
+** create partition table: "mklabel gpt"
+** check: print should display "Partition Table: gpt"
 * create partition
-** sudo parted
-** select /dev/sdd
-** print
-** if any partition, remove it: rm 1
-** create partition table: mklabel gpt
+** "mkpart primary ext4 1MB 1000GB"
+** check with "print": ext4 partiton shall exist
+** save with "quit"
+* create file system
+** sudo mkfs.ext4 /dev/sdd1
+** check message is "Writing superblocks and filesystem accounting information: done"
+* mount 
+** create mountpoint: mkdir $HOME/mountpoint
+** mount read/write for ?: "sudo mount --types auto --options rw /dev/sdd1 $HOME/backup"
+** try writing a file: "touch $HOME/backup/test"
+* copy files
+** create folder: "sudo mkdir $HOME/backup/2022-11-21"
+** copy directory tree: "sudo cp --recursive $HOME/data $HOME/backup/2022-11-21"
+* give user access to files (current owner is root)
+** read/write for everyone: "chmod --recursive a=rw $HOME/backup/2022-11-21"
+** read/write for specific user: "setfacl --recursive -m u:username:rwx $HOME/backup/2022-11-21"
+* add rsync
