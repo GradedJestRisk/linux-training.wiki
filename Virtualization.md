@@ -10,27 +10,28 @@ Steps:
 Check UEFI is enabled:
 * install UEFI boot manager: <code>sudo apt install efibootmgr</code>
 * load it: <code>sudo efibootmgr</code>
-* you should NOT get <code>EFI variables not supported</code>, but 
-<pre>
+* you should NOT get <code>EFI variables not supported</code>, but something like
+```shell
 BootCurrent: 0000
 Timeout: 0 seconds
 BootOrder: 0000,0004,0001,0002,0005,0003
-</pre>
+```
+
+
 
 Then:
 * download image: [https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/ IE on Windows]
 * import in Virtualbox (File/import appliance)
 * start
 * if you get this error message <code>Kernel driver not installed (rc=-1908)</code>, go on:
-* run <code> sudo modprobe vboxdrv </code>
-* if you get <code>modprobe: ERROR: could not insert 'vboxdrv': Operation not permitted</code>
-* disable UEFI secure boot in BIOS
-** [https://support.hp.com/sg-en/document/c04784866 Here for HP]
+  * run <code> sudo modprobe vboxdrv </code>
+  * if you get `modprobe: ERROR: could not insert 'vboxdrv': Operation not permitted`, then disable UEFI secure boot in BIOS - [Here for HP](https://support.hp.com/sg-en/document/c04784866) 
 
 ## LXC/LXD
 
-https://ubuntu.com/tutorials/how-to-install-a-windows-11-vm-using-lxd#4-install-windows
-https://discourse.ubuntu.com/t/how-to-install-a-windows-11-vm-using-lxd/28940/14
+[Source](https://ubuntu.com/tutorials/how-to-install-a-windows-11-vm-using-lxd#4-install-windows)
+
+[Source](https://discourse.ubuntu.com/t/how-to-install-a-windows-11-vm-using-lxd/28940/14)
 
 ### Install 
 
@@ -122,3 +123,12 @@ lxc network list
 # Check used
 
 ```
+
+## QubeOS
+https://www.qubes-os.org/doc/installation-guide/
+
+https://forum.qubes-os.org/t/how-do-i-install-windows/12769
+
+
+## Boxes
+https://www.ctrl.blog/entry/how-to-win11-in-gnome-boxes.html
