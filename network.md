@@ -129,26 +129,45 @@ Send form data from file and get token from response header
     -D -
 
 ### httpie
+https://httpie.io/cli
+
+Send JSON with headers
+```shell
+http PUT pie.dev/put X-API-Token:123 name=John
+```
+
+Download
+```shell
+http pie.dev/image/png > image.png
+```
 
 
 ## sniff local calls to outside 
 
+Install httpry
+```shell
+sudo apt-get install -y httpry
+```
 
 First, get interface name `route`
 
 In another terminal, get this ready
-
-    curl --header "Content-Type: application/json" \                                                                                                                                                                                                    
+```shell
+    curl --header "Content-Type: application/json" \                                          
       --request PUT \
       --data '{}' \
       http://httpbin.org/put
+```
+
 
 Then:
 
 -   overview : `sudo httpry -i INTERFACE_NAME`
 
 You will get
+```shell
 
+```
     Starting capture on enp0s31f6 interface
     2020-05-14 21:31:36 192.168.1.14    34.230.193.231  >   PUT httpbin.org /put    HTTP/1.1    
     2020-05-14 21:31:36 34.230.193.231  192.168.1.14    <   -   -   -   HTTP/1.1    100 
@@ -156,7 +175,9 @@ You will get
 -   details: `sudo tcpflow -p -c -i INTERFACE_NAME port 80`
 
 You wil get
+```shell
 
+```
     192.168.001.014.45326-034.230.193.231.00080: PUT /put HTTP/1.1
     Host: httpbin.org
     User-Agent: curl/7.58.0
