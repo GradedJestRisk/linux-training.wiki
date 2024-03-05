@@ -14,7 +14,59 @@ List:
 -   get domain details `whois ``<DOMAIN>`{=html}
 -   get DNS details `host -v ``<DOMAIN>`{=html}
 
+## Get general info
+
+### MAC address
+
+Get network adapters
+```shell
+sudo lshw -C network
+```
+
+The MAC address is in `serial` property
+```shell
+*-network                 
+   description: Wireless interface
+   logical name: wlp58s0
+    serial: 60:f2:62:8d:aa:13
+```
+
+### IP
+
+In shell
+```shell
+curl ifconfig.me
+```
+
+Or visit https://ifconfig.me/
+
+### Network adapter
+
+```shell
+ip -color -brief addr
+```
+
+You'll get status and IP per adapter
+```shell
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s31f6        DOWN           
+wlp58s0          UP             172.19.211.206/22 fe80::1d02:812c:d002:4279/64
+```
+To get amount of data transferred
+```shell
+ip -color -stat -human addr show
+```
+
 ## make HTTP requests
+
+### cat
+Useful in bare-metal docker images
+
+```shell
+exec 3<>/dev/tcp/127.0.0.1/9310;
+echo -e \"GET /auth/ HTTP/1.1\nhost:localhost:9310\n\" >&3;
+timeout --preserve-status 1 cat <&3
+```
 
 ### wget
 

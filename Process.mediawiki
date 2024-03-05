@@ -41,3 +41,11 @@ List:
 * a user wishes to interrupt the process (Ctrl-C) / INTerruption / SIGINT 
 * ? wishes to terminate the process (Ctrl-C) / TERmination / SIGTERM (SIGINT is nearly identical to SIGTERM)
 * terminate immediately  / KILL the process / SIGKILL (cannot be caught or ignored)
+
+## Run parallel
+https://linuxsimply.com/bash-scripting-tutorial/basics/executing/run-commands-in-parallel/
+
+Wait for all processes to finish
+```shell
+sleep 5 & sleep 1 & wait
+```
