@@ -112,6 +112,23 @@ Random or time-based does not matter much
 
 ````
 
+## pandoc
+
+Convert from one format to another
+```shell
+pandoc --from <SOURCE_TYPE> --to <TARGET_TYPE> $TARGET_FILE>
+```
+
+From `mediawiki` to `markdown`, removing the original file.
+```shell
+FILE_NAME=<FILE>; pandoc --from mediawiki --to markdown $FILE_NAME.mediawiki > $FILE_NAME.md; rm $FILE_NAME.mediawiki
+```
+
+Formats are supported (`from` and `to`):
+- Microsoft Word: `docx`
+- Markdown: `markdown`
+
+
 ## Specific
 
 ### JSON

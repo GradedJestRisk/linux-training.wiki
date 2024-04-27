@@ -193,6 +193,62 @@ Download
 http pie.dev/image/png > image.png
 ```
 
+### siege
+
+`$HOME/.siege/siege.conf`
+
+Make:
+- calls to URL ``
+- using header `
+- --content-type="text
+- 10 clients at once
+- during a minute
+- 
+```shell
+siege --concurrent=10  --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" --time=60s 'http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=950590100194&quantiemeAnnee=&numeroDepartement=#selectTraceParPage'
+```
+
+File
+```text
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=1&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=2&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=3&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=4&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=5&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=6&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=7&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=8&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=9&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=10&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=11&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
+```
+
+```shell
+siege --verbose --concurrent=1  --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" --reps=1 --file=url.txt
+```
+
+```shell
+siege --concurrent=10  --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" --reps=10 --file=url.txt
+```
+
+Same but 10 request per client (`reps`)
+
+```shell
+siege --concurrent=10  --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" --reps=10 'http://localhost:9880/ptm-visualisation/resultats-recherche-avancee?dateDebut=2021-07-06&dateFin=2021-07-06&_afficherLesTracesDeTypeEcriture=on&afficherLesTracesDeTypeEcriture=true&_afficherLesTracesDeTypeLecture=on&identifiantRessource=950590100194&quantiemeAnnee=&numeroDepartement=&champRio=&champIdentiteAuteur=&action=modification-etatcivil&organisation=&codeAutorite=&nbTracesParPage=1'
+```
+
+Response time
+The average time it took to respond to each simulated user's requests.
+
+	
+Response time
+The average time it took to respond to each simulated user's requests.
+
+
+Transaction rate
+The average number of transactions the server was able to handle
+per second, in a nutshell: it is the count of all transactions
+divided by elapsed time.
 
 ## sniff local calls to outside 
 
