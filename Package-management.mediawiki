@@ -75,6 +75,11 @@ Make package [https://askubuntu.com/questions/618471/why-is-ubuntu-moving-to-sna
 == Run ==
 Run a GUI: <code>nohup snap run &</code>
 
+== proxy ==
+
+sudo snap set system proxy.http=$PROXY
+sudo snap set system proxy.https=$PROXY
+
 = SDKMAN!=
 SDK installer, eg. for Java <SDK_NAME> is 
 
