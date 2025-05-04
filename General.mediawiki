@@ -20,9 +20,9 @@ List:
 On startup, system:
 * mount all elements in <code>/etc/fstab</code> (except those with noauto option);
 * start [https://github.com/GradedJestRisk/linux-training/wiki/General#services services] with autostart option
-* start some applications, previously set up using:
-** UI: use <code> gnome-session-properties </code>;
-** CLI: create a autostart (<code>.desktop</code>) file in <code>~/.config/autostart</code> folder.
+* start some applications:
+** UI: to add a UI application, run <code> gnome-session-properties </code>;
+** CLI: to add a CLI application, use your terminal `rc` file or create a autostart (<code>.desktop</code>) file in <code>~/.config/autostart</code> folder.
 
 Sample of autostart file for Keepass : <code> keepassxc.desktop </code> file :
 <pre>
