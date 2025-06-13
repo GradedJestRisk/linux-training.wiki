@@ -1,12 +1,12 @@
 # Overview
 List:
 * get encoding: `file --mime $FILENAME`
-* check line ending `cat -A $FILENAME` (`^M$` in Windows and `$` in Unix)
+* check line ending `cat --show-all $FILENAME` (`^M$` in Windows and `$` in Unix)
 * change line ending  (works stdin/out) `dos2unix`
 * change encoding (works stdin/out) `iconv --from-code=ISO-8859-1 --to-code=UTF-8//TRANSLIT $INPUT_FILE --output=$OUTPOUT_FILE`
 * list all files from a folder in a file ` ls [FOLDER] > [FILENAME] `
-* delete a line matching a pattern `  sed -i '/[PATTERN] /d' [FILENAME] `
-* add string to start of each line ` sed -e 's/^/[STRING_TO_ADD]/' -i [FILENAME]`
+* delete a line matching a pattern `  sed --in-place='/[PATTERN] /d' [FILENAME] `
+* add string to start of each line ` sed --expression='s/^/[STRING_TO_ADD]/' -i [FILENAME]`
 
 # Search
 
