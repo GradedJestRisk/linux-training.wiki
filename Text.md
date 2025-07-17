@@ -193,6 +193,8 @@ Formats are supported (`from` and `to`):
 
 ## Specific
 
+[See also dedicated Wiki|https://github.com/GradedJestRisk/data-document-language/wiki]
+
 ### JSON
 
 #### jq
