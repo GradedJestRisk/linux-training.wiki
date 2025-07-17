@@ -20,4 +20,8 @@ hello
 Run command only if the pipe send something
 ```
 echo "hello" | xargs --no-run-if-empty echo $1
+diff <(echo "a" ) <(echo "a") | wc -l
+#0
+diff <(echo "a" ) <(echo "a") | xargs --no-run-if-empty echo "I shall not be displayed"
+diff <(echo "a" ) <(echo "b") | xargs --no-run-if-empty echo "I've been run, with arguments"
 ```
