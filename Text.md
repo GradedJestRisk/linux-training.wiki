@@ -2,12 +2,17 @@
 
 ## echo
 
-To create a file and supply text
+To display text on standard output
+```shell
+echo "Path is $PATH"
+```
+
+To create a file with text
 ```shell
 echo "foo" > file.txt
 ```
 
-To append text at the end of a file
+To append text at the end of an existing file
 ```shell
 echo "bar" >> file.txt
 ```
@@ -68,7 +73,23 @@ cat > file.txt
 
 ## head
 
+Show first lines of a huge file, or just the first
+
+```shell
+head --lines=1
+```
+
 ## tail
+
+Show last lines of a huge file (or a fd)
+```
+tail $FILE
+```
+
+Show last lines of a file which is currently written
+```shell
+tail --follow --lines=10
+```
 
 ## split
 Split one files into several files (per lines)
@@ -80,8 +101,49 @@ head -n 5000000 $RAW_DATA_FILE_PATH | split -d -l 100000 --additional-suffix=.cs
 
 ## cut
 
+`cut` pick fields from a list of rows, eg. CSV values
+```text
+jane;doe;scientist
+mary;shelley;writer
+```
+
+Pick the second occurence, eg. a folder in a path
+```shell
+echo 'a/b/c' | cut --delimiter=/ --fields=2
+b
+```
+Strip the first occurence, eg. removing a leading folder in a path
+```shell
+echo 'a/b/c' | cut --delimiter=/ --fields=1 --complement
+/b/c
+```
+
+## diff
+
+Show differences between two files.
+```shell
+diff $FILE_ONE $FILE_TWO
+```
+
+Show differences between two commands.
+
+Show the files which are modified but not staged
+```shell
+diff <(git diff --name-only) <(git diff --name-only --staged)
+```
+
+## comm
+
+Show common lines of two files
+
+Show only common fines: use parameters `-1 -2`
+```shell
+comm -1 -2 <(git diff --name-only $BACKEND_DIRECTORY) <(git diff --name-only --staged $BACKEND_DIRECTORY)
+```
 
 ## wc
+Count words
+
 
 ## awk
 
