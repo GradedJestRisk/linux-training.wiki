@@ -171,7 +171,6 @@ Random or time-based does not matter much
 ( for i in {1..10000}; do; uuidgen --random; done > /dev/null; )  5,71s user 2,86s system 99% cpu 8,620 total
 > time (1>/dev/null for i in {1..10000}; do uuidgen --time; done)
 ( for i in {1..10000}; do; uuidgen --time; done > /dev/null; )  5,84s user 3,03s system 92% cpu 9,621 total
-
 ````
 
 ## pandoc
@@ -193,7 +192,7 @@ Formats are supported (`from` and `to`):
 
 ## Specific
 
-[See also dedicated Wiki|https://github.com/GradedJestRisk/data-document-language/wiki]
+[See also dedicated Wiki](https://github.com/GradedJestRisk/data-document-language/wiki)
 
 ### JSON
 
