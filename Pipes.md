@@ -1,11 +1,35 @@
 # Pipes
 
-## Piping
+## piping
 
 Pass some content to another command
 ```
 echo "." | ls
 ```
+
+## as root
+
+You can't pipe or redirect between subshells keeping `root` privileges
+``` shell
+sudo echo 'some text' >> /path/to/privileged/file
+```
+
+You can run command interactively in `root` mode
+```shell
+sudo --login
+echo 'some text' >> /path/to/privileged/file
+```
+
+Or consider sponge
+```shell
+echo "some text" | sudo sponge /path/to/privileged/file
+```
+
+> sponge reads standard input and writes it out to the specified file. 
+> Unlike a shell redirect, sponge soaks up all its input before writing the output file. 
+> This allows constructing pipelines that read from and write to the same file.
+
+[SO](https://unix.stackexchange.com/questions/106663/how-to-run-a-command-that-involves-redirecting-or-piping-with-sudo)
 
 ## pass argument
 
