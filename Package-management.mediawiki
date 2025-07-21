@@ -81,15 +81,35 @@ sudo snap set system proxy.http=$PROXY
 sudo snap set system proxy.https=$PROXY
 
 = SDKMAN!=
-SDK installer, eg. for Java <SDK_NAME> is 
+
+SDK installer for 
+- Java
+- Maven
+- Gradle
 
 == Install ==
 
-Steps from [https://sdkman.io/install  official site]:
+SDKman is using `curl` under the hood.
+
+Steps :
+* check API is reachable (or [setup curl](https://github.com/GradedJestRisk/linux-training/wiki/curl#proxy) )  `curl https://api.sdkman.io/2/candidates/all`
 * bootstrap install <code> curl -s "https://get.sdkman.io" | bash </code>
 * get new environment <code> source "/home/<USER>/.sdkman/bin/sdkman-init.sh" </code>
 * check version <code> sdk version </code>
 * configure bash & zsh (consider using plugins)
+
+[https://sdkman.io/install  Doc]
+
+If you've got `INTERNET NOT REACHABLE!`, 
+- check proxy (see above);
+- configure [https://sdkman.io/usage/#configuration timeouts] using [https://github.com/GradedJestRisk/linux-training/wiki/curl#failure curl guidelines]
+<pre> 
+sdkman_curl_connect_timeout=5
+sdkman_curl_continue=true
+sdkman_curl_max_time=10
+</pre>
+
+[https://github.com/sdkman/sdkman-cli/blob/b8d230b520debaefc4d004683c70ad9ce58075e3/src/main/bash/sdkman-init.sh#L88 Source]
 
 ==General==
 Config file is <code> ~/.sdkman/etc/config  </code><br/>
