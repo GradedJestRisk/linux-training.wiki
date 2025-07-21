@@ -1,5 +1,25 @@
 # curl
 
+## Setup
+
+2 ways:
+- curl configuration file `~/.curlrc` for each call;
+- environment variable for a single call.
+
+
+### Proxy
+
+You can disable proxy with `--noproxy`
+```shell
+curl --noproxy '*' http://www.stackoverflow.com
+```
+
+`.curlrc`
+```text
+proxy = 1.2.3.4
+noproxy = .dev,localhost,127.0.0.1
+```
+
 ## Failure
 
 `curl` tries any query just one time, but you can ask him to keep trying.
