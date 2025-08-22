@@ -75,6 +75,34 @@ Make package [https://askubuntu.com/questions/618471/why-is-ubuntu-moving-to-sna
 == Run ==
 Run a GUI: <code>nohup snap run &</code>
 
+== Remove ==
+
+Without backing up data
+```shell
+sudo snap remove --purge $PACKAGE
+```
+
+=== Stop task ===
+
+List task.
+```shell
+sudo snap changes
+```
+
+It will give you back a list.
+```
+ID   Status   Spawn                Ready                Summary
+377  Done     today at 09:28 CEST  today at 09:28 CEST  Auto-refresh snaps "code", "glab"
+378  Undoing  today at 10:47 CEST  -                    Remove "docker" snap
+379  Done     today at 10:55 CEST  today at 10:55 CEST  Refresh all snaps: no updates
+```
+
+To stop "Remove docker app", use `abort`.
+
+```shell
+sudo snap abort 378
+```
+
 == proxy ==
 
 sudo snap set system proxy.http=$PROXY
@@ -82,7 +110,7 @@ sudo snap set system proxy.https=$PROXY
 
 = SDKMAN!=
 
-SDK installer for 
+SDK installer for
 - Java
 - Maven
 - Gradle
@@ -100,10 +128,10 @@ Steps :
 
 [https://sdkman.io/install  Doc]
 
-If you've got `INTERNET NOT REACHABLE!`, 
+If you've got `INTERNET NOT REACHABLE!`,
 - check proxy (see above);
 - configure [https://sdkman.io/usage/#configuration timeouts] using [https://github.com/GradedJestRisk/linux-training/wiki/curl#failure curl guidelines]
-<pre> 
+<pre>
 sdkman_curl_connect_timeout=5
 sdkman_curl_continue=true
 sdkman_curl_max_time=10

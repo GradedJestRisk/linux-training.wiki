@@ -19,6 +19,11 @@ Ignore signals:
 * make a process ignore SIGHUP signal, and allow logout (redirect input to NULL, output and error to separate files) <code> nohup <COMMAND> > <OUTPUT_FILE> 2> <ERROR_FILE> < /dev/null  </code>
 * make a process ignore SIGHUP signal, and allow logout (redirect input, output, error to NULL) <code> nohup <COMMAND> >/dev/null 2>&1 </code>
 
+```shell
+$PROGRAM </dev/null &>/dev/null &
+```
+https://superuser.com/questions/178587/how-do-i-detach-a-process-from-terminal-entirely
+
 == Kill ==
 List:
 * force, using process ID <code>kill -9 <PID</code>

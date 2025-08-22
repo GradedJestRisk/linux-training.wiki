@@ -52,6 +52,8 @@ Split:
 * horizontal: Ctrl Shift O 
 * navigate: Alt + Arrows
 
+Empty terminal: Ctrl+Shift+G
+
 == Settings ==
 List:
 * infinite scrollback: 

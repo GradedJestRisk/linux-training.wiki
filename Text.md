@@ -57,7 +57,7 @@ cat file1.txt file2.txt > file3.txt
 
 To display a file content (showing special characters and line number)
 ```shell
-cat --show-all --number README.md
+cat --show-all --number README.startup.md
 ```
 
 To edit a file interactively (hit Ctrl-D after keying in, you can key in several lines)
@@ -182,7 +182,7 @@ pandoc --from <SOURCE_TYPE> --to <TARGET_TYPE> $TARGET_FILE>
 
 From `mediawiki` to `markdown`, removing the original file.
 ```shell
-FILE_NAME=<FILE>; pandoc --from mediawiki --to markdown $FILE_NAME.mediawiki > $FILE_NAME.md; rm $FILE_NAME.mediawiki
+FILE_NAME=<FILE>; pandoc --from mediawiki --to markdown $FILE_NAME.mediawiki > $FILE_NAME.startup.md; rm $FILE_NAME.mediawiki
 ```
 
 Formats are supported (`from` and `to`):
@@ -196,15 +196,76 @@ Formats are supported (`from` and `to`):
 
 ### JSON
 
+Key-value / property
+```json
+{
+    "name": "Jane",
+    "job" : "Database administrator"
+}
+```
+
 #### jq
+https://jqlang.github.io/jq/manual/
+
+
+#### Check JSON
+`.` is identify filter, use it to check file is valid JSON
+
+```shell
+> echo '[{"foo":"bar"},{"foobar":"barfoo"}]' | jq .
+[
+  {
+    "foo": "bar"
+  },
+  {
+    "foobar": "barfoo"
+  }
+]
+```
+
+##### Properties (value)
+
+```shell
+> echo '{"foo":"bar"}' | jq '.foo'
+"baré
+```
 
 #####  Arrays
 
 https://jqlang.github.io/jq/manual/#basic-filters
+
+Get value of first element's key
 ```shell
-> echo '[{"foo":"bar"}]' | jq '.[0].foo'
-"bar
+> echo '[{"foo":"bar"},{"foobar":"barfoo"}]' | jq '.[0].foo'
+"bar"
 ```
+
+Get value of all element's key
+```shell
+> echo '[{"foo":"foo"},{"foo":"bar"}]' | jq '.[].foo'
+"foo"
+"bar"
+```
+
+Get several values of all element's key
+```shell
+echo '{ "team" : [{"name": "Jane","job" : "Database administrator"},{"name": "Mattie","job" : "Back-end developer"}] }' | jq '.team | keys[] as $k | [$k, (.[$k] .name), (.[$k] .job)]'
+```
+
+```shell
+[
+  0,
+  "Jane",
+  "Database administrator"
+]
+[
+  1,
+  "Mattie",
+  "Back-end developer"
+]
+```
+
+https://www.markhneedham.com/blog/2021/05/19/jq-select-multiple-keys/
 
 ### CSV
 
@@ -215,3 +276,30 @@ https://miller.readthedocs.io
 ```shell
 mlr --csv cat $FILENAME
 ```
+
+### YAML
+
+Dataset `/tmp/team.yml`
+```yaml
+members:
+  - name: Jane
+    job: Database administrator
+  - name: Mattie
+    job: Back-end developer                                
+```
+
+
+#### yq
+
+https://kislyuk.github.io/yq/
+
+Get value of all element's key
+```shell
+echo /tmp/team.yml | yq '.members[].name'
+```
+Returns
+```text
+"Jane"
+"Mattie"
+```
+

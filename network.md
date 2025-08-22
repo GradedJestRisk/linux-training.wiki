@@ -294,3 +294,7 @@ You wil get
     Content-Length: 35
     {"username":"xyz","password":"xyz"}
     (..)
+
+## Share Internet connection to external device through bluetooth
+
+https://unix.stackexchange.com/questions/320428/how-can-i-share-my-wifi-connection-through-bluetooth

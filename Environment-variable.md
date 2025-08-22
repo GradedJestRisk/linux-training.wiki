@@ -1,3 +1,26 @@
+# Environment variables
+
+https://barker.codes/blog/loading-dot-env-files-in-a-unix-shell/
+
+## bash
+
+The file containing environment variable definition can be anywhere, not only in the local folder. 
+
+```shell
+FOO=bar
+```
+
+Set from `.myenvfile`
+```shell
+export $(grep -v '^#' .myenvfile | xargs)
+```
+
+Unset from `.myenvfile`
+```shell
+unset $(grep -v '^#' .myenvfile | awk 'BEGIN { FS = "=" } ; { print $1 }')
+```
+
+
 ## direnv 
 List:
 * load .envrc file
