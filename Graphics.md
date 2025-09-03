@@ -14,7 +14,7 @@ Using [GUI](https://github.com/lordamit/Brightness)
 
 ## Picture
 
-## Shrink imaage to fit a given size
+### Shrink image to fit a given size
 
 ```shell
 sudo apt-get install jpegoptim
@@ -28,5 +28,10 @@ jpegoptim --size=100k <FILE> --overwrite
 
 ```shell
 sudo apt install libheif-examples
+
+# single-file conversion
+heif-convert $HEIC_FILENAME $JPEG_FILENAME
+
+# folder conversion
 for file in *.heic; do heif-convert $file ${file/%.heic/.jpg}; done
 ```
