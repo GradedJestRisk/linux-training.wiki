@@ -24,7 +24,7 @@ jpegoptim --size=15k <SOURCE_FILE> --dest <TARGET_DIRECTORY>
 jpegoptim --size=100k <FILE> --overwrite
 ```
 
-## Convert from .heic to .jpg
+### Convert from .heic to .jpg
 
 ```shell
 sudo apt install libheif-examples
