@@ -135,7 +135,11 @@ ssh $USERNAME@$HOSTNAME -p$PORT
 
 ## scp
 
-Use SSH key for authentication
+[Tutorial](https://www.hostinger.com/fr/tutoriels/comment-utiliser-la-commande-scp-linux#Points_a_surveiller)
+
+Use SSH key for authentication or password
+
+Will create target folder if not exists
 
 To copy
 - from a remote server to another remote server
