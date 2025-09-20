@@ -125,3 +125,30 @@ List:
 *** read/write for specific user: "setfacl --recursive -m u:username:rwx $HOME/backup/2022-11-21"
 ** tar https://docstore.mik.ua/orelly/unix3/upt/ch10_13.htm
 ** rsync
+
+## rsync
+
+## ssh
+```terminal
+ssh $USERNAME@$HOSTNAME -p$PORT
+```
+
+## scp
+
+Use SSH key for authentication
+
+To copy
+- from a remote server to another remote server
+- folders, recursively
+- preserving timestamp
+```shell
+scp -r -p $SOURCE_USERNAME:/$SOURCE_FOLDER $TARGET_USERNAME@TARGET_HOSTNAME:/$TARGET_FOLDER
+```
+
+To copy
+- from a local server to another remote server
+- folders, recursively
+- preserving timestamp
+```shell
+scp -r -p $SOURCE_FOLDER $TARGET_USERNAME@TARGET_HOSTNAME:/$TARGET_FOLDER
+```
