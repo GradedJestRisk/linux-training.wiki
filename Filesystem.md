@@ -126,14 +126,42 @@ List:
 ** tar https://docstore.mik.ua/orelly/unix3/upt/ch10_13.htm
 ** rsync
 
-## rsync
 
-## ssh
+
+## locally
+
+### cp
+
+Copy
+- recursively
+- preserve timestamp
+
+```shell
+cp --archive --verbose $SOURCE_FOLDER $DESTINATION_FOLDER
+```
+
+https://unix.stackexchange.com/questions/56047/progress-information-via-pv-for-directory-copy
+
+### rsync
+
+Copy
+- recursively
+- preserve timestamp
+
+Display progress for whole transfer, not per-file basis
+```shell
+rsync --archive --info=progress2 $SOURCE_FOLDER $DESTINATION_FOLDER
+```
+
+## remotely
+
+### ssh
 ```terminal
 ssh $USERNAME@$HOSTNAME -p$PORT
 ```
 
-## scp
+
+### scp
 
 [Tutorial](https://www.hostinger.com/fr/tutoriels/comment-utiliser-la-commande-scp-linux#Points_a_surveiller)
 
