@@ -140,7 +140,13 @@ sdkman_curl_max_time=10
 [https://github.com/sdkman/sdkman-cli/blob/b8d230b520debaefc4d004683c70ad9ce58075e3/src/main/bash/sdkman-init.sh#L88 Source]
 
 ==General==
-Config file is <code> ~/.sdkman/etc/config  </code><br/>
+
+Configuration file is <code> ~/.sdkman/etc/config  </code><br/>
+```
+# Activate hook to load .sdkmanrc when you enter a directory
+sdkman_auto_env=true
+```
+
 Help <code> sdk help  </code><br/>
 
 ==Commands==
