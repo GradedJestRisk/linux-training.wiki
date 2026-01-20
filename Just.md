@@ -18,6 +18,8 @@ just --completions zsh > ~/.zsh/completion/just.zsh
 source ~/.zshrc
 ```
 
+Or [here](https://stackoverflow.com/questions/25290751/where-to-place-zsh-autocompletion-script-on-linux)
+
 Create
 ```shell
 touch justfile
