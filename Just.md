@@ -7,18 +7,27 @@ https://cheatography.com/linux-china/cheat-sheets/justfile/
 
 ## Install
 
-Install
+Use snap (or [something else](https://just.systems/man/en/packages.html))
 ```
+snap install --edge --classic just
 ```
 
-Add completion
+Add completion using `oh-my-zsh` ([source](https://github.com/casey/just/issues/618))
 ```shell
-mkdir --parents ~/.zsh/completion
-just --completions zsh > ~/.zsh/completion/just.zsh
-source ~/.zshrc
+# check that fpath target this folder
+echo $fpath | grep "$HOME/.oh-my-zsh/completions"
+
+# create this folder
+local ZSH_COMPLETIONS_DIR="$HOME/.oh-my-zsh/completions"
+mkdir --parents $ZSH_COMPLETIONS_DIR
+
+# generate completion script
+just --completions zsh > "${ZSH_COMPLETIONS_DIR}/_just"
+
+# logout
+exit
 ```
 
-Or [here](https://stackoverflow.com/questions/25290751/where-to-place-zsh-autocompletion-script-on-linux)
 
 Create
 ```shell
@@ -31,10 +40,24 @@ hello:
    echo "Hello, world!"
 ```
 
-Call it
+Call it (press tab twice)
 ```shell
-just hello
+just
 ```
+
+If working, autocompletion should display
+```
+> just
+hello
+```
+
+Call it striking Enter
+It should display the recipe script and execute it
+```
+echo "Hello, world!"
+Hello, world!
+```
+
 
 
 ## Integrate
