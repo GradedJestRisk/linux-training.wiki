@@ -11,6 +11,31 @@ List:
 * Delete folder and contained files : `rm --recursive --force HEAD_FOLDER_NAME `
 * Find file by name : `find STARTING_PATH -name FILTER `
 
+## Basics
+
+Block size 
+- drive block size is 512 bytes
+- OS block size is 4096 bytes (4 kbytes)
+
+To find the count of drive blocks a file use
+```shell
+stat $FILE
+```
+
+You get 707 976 blocks for 362 479 616 bytes, which are roughly 512 bytes blocks.
+```text
+ File: base/16384/16385
+  Size: 362479616 	Blocks: 707976     IO Block: 4096   regular file
+```
+
+[Reference](https://askubuntu.com/questions/946521/what-is-the-meaning-of-io-block-and-how-is-it-calculated)
+
+You can't use `ls` to get the block count, unless you pass the `block-size` parameter which is clumsy.
+```shell
+ls -ls --block-size=4K 
+```
+
+[Reference](https://unix.stackexchange.com/questions/684873/ls-ls-output-shows-larger-number-of-blocks-than-the-file-size)
 
 ## Structure
 
@@ -44,6 +69,7 @@ Unmount
 Grateful <code># sudo umount DESTINATION_DIR -l</code>
 
 Forceful <code># sudo umount -f DESTINATION_DIR</code>
+
 
 ## List (ls)
 General:
