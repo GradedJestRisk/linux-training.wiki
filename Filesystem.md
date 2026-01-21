@@ -1,42 +1,27 @@
 ## Overview 
 
 List:
-* add to path <code>export PATH=$PATH:PATH_TO_ADD</code>
+* add to path : `export PATH=$PATH:PATH_TO_ADD`
+* Show (physical) location : `pwd -P`
+* Change owner : `chown OWNER FILE`
+* Soft link :  `ln --symbolic TARGET LINK_NAME`
+* Create folder : `mkdir FOLDER_NAME` 
+* Delete file : `rm FILE_NAME` 
+* Delete folder : `rmdir FOLDER_NAME` 
+* Delete folder and contained files : `rm --recursive --force HEAD_FOLDER_NAME `
+* Find file by name : `find STARTING_PATH -name FILTER `
 
-{|
-! Need !! Syntax 
-|-
-| Show (physical) location || <code> pwd -P </code> || 
-|-
-| Change owner || <code> chown OWNER FILE </code> || 
-|-
-| Soft link || <code> ln -s TARGET LINK_NAME </code> (--symbolic) || 
-|-
-| Create folder || <code> mkdir FOLDER_NAME </code> || 
-|-
-| Delete file || <code> rm FILE_NAME </code> || 
-|-
-| Delete folder || <code> rmdir FOLDER_NAME </code> || 
-|-
-| Delete folder and contained files || <code> rm -rf HEAD_FOLDER_NAME </code> || 
-|-
-| Find file by name || <code> find STARTING_PATH -name FILTER </code> || 
-|}
 
-= Structure =
-[http://www.pathname.com/fhs/ Full]
-{|
-|+ Structure
-! Path !! Content !!
-|-
-| /snap || containerized applications || 
-|-
-| /home || user-specific data (not programs) || 
-|-
-| /media || user-specific mounted data (not programs) || 
-|}
+## Structure
 
-= Mount =
+Frequent
+- /snap :  containerized applications
+- /home : user-specific data (not programs)
+- /media : user-specific mounted data (not programs)
+
+[All](http://www.pathname.com/fhs/)
+
+## Mount
 
 View mount points
 
@@ -60,7 +45,7 @@ Grateful <code># sudo umount DESTINATION_DIR -l</code>
 
 Forceful <code># sudo umount -f DESTINATION_DIR</code>
 
-= List (ls) =
+## List (ls)
 General:
 * list: <code> -l </code> (l for list)
 * sort
@@ -79,7 +64,7 @@ General:
 **** <code> = </code> : socket
 **** <code> > </code> : door
 
-== enhance output ==
+## enhance output
 List
 * in list
 * directories blue and DIRECTORY_NAME/
@@ -90,7 +75,7 @@ List
 Gives
 <code>alias ls='ls -lFh --color=always | awk '\''{print $5,$6,$7,$8,$9}'\'' | column -t'</code><br/>
 
-= Backup =
+## Backup
 
 https://phoenixnap.com/kb/linux-create-partition
 
