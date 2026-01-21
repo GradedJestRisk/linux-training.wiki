@@ -37,6 +37,24 @@ ls -ls --block-size=4K
 
 [Reference](https://unix.stackexchange.com/questions/684873/ls-ls-output-shows-larger-number-of-blocks-than-the-file-size)
 
+To find if blocks are contiguous on the filesystem
+```
+sudo hdparm --fibmap  $FILE
+```
+
+You get a list of blocks spans, eg 16, then 49 136
+```
+ filesystem blocksize 4096, begins at LBA 0; assuming 512 byte sectors.
+ byte_offset  begin_LBA    end_LBA    sectors
+           0  526071904  526071919         16
+        8192  755184728  755233863      49136
+    25165824  692322304  692355071      32768
+    41943040   27770880   27820031      49152
+    67108864   27869184   27918335      49152
+
+```
+
+
 ## Structure
 
 Frequent
