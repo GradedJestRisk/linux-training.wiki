@@ -51,8 +51,31 @@ You get a list of blocks spans, eg 16, then 49 136
     25165824  692322304  692355071      32768
     41943040   27770880   27820031      49152
     67108864   27869184   27918335      49152
-
 ```
+
+To check if a file is fragmented, this is located in non-continuous block, you need the extent count.
+A extent is a block-contiguous set.
+
+To get extent count
+```
+filefrag -v $FILE
+```
+
+You get 32 here
+```
+Filesystem type is: ef53
+File size of /var/lib/docker/volumes/sandbox_postgresql_data/_data/base/16384/16401 is 362479616 (88496 blocks of 4096 bytes)
+ ext:     logical_offset:        physical_offset: length:   expected: flags:
+   0:        0..    1023:  105417728.. 105418751:   1024:            
+   1:     1024..    2047:  105431040.. 105432063:   1024:  105418752:
+   2:     2048..    4095:   67688448..  67690495:   2048:  105432064:
+   3:     4096..    6143:   67594240..  67596287:   2048:   67690496
+  (..)
+  31:    88064..   88495:   87228416..  87228847:    432:   67880960: last,eof
+/var/lib/docker/volumes/sandbox_postgresql_data/_data/base/16384/16401: 32 extents found
+```
+
+[Reference](https://askubuntu.com/questions/69608/filefrag-whats-going-on-here)
 
 
 ## Structure
