@@ -147,6 +147,21 @@ Count words
 
 ## awk
 
+`awk` take text as input and transform it.
+
+Basically, you can split a line into token when multiple whitespace occurs.
+Cut can handle a fixed whitespace, while awk can handle many. 
+```shell
+echo "Hello world" | cut --delimiter=" " --fields=2
+echo "Hello    world" | cut --delimiter=" " --fields=2
+echo "Hello world" | awk '{print $2}'
+echo "Hello    world" | awk '{print $2}'
+```
+world
+
+world
+world
+
 ## sed
 
 ## uuid
