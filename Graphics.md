@@ -35,3 +35,19 @@ heif-convert $HEIC_FILENAME $JPEG_FILENAME
 # folder conversion
 for file in *.heic; do heif-convert $file ${file/%.heic/.jpg}; done
 ```
+
+## graph
+
+### plot to console
+
+#### ttyplot
+
+[Source](https://github.com/tenox7/ttyplot)
+
+Plot memory consumption
+```shell
+snap install ttyplot
+export PID_MONITOR=<OS_PID>;
+while :; do grep -oP '^VmRSS:\s+\K\d+' /proc/$PID_MONITOR/status \
+    | numfmt --from-unit Ki --to-unit Mi; sleep 1; done | ttyplot -u Mi
+```
