@@ -16,4 +16,22 @@ List:
 * connect to SERVER: <code>ssh -i <KEY_FILENAME_WITHOUT_.PUB>  <SERVER> </code>
 * expose distant port DISTANT_PORT on localhost:LOCAL_PORT: <code>ssh -i -L <LOCAL_PORT>:localhost:<DISTANT_PORT> <KEY_FILENAME_WITHOUT_.PUB>  <SERVER> </code>
 
+## Server
+
+### Debug connection problems
+
+Expose port if docker
+``` 
+docker run --name ssh --detach -p 22:22 -p 23:23 ssh
+```
+
+Start a server in debug mode on port 23
+``` 
+/usr/sbin/sshd -d -p 23
+``` 
+
+Try to connect
+```
+ssh -vvv jane@172.17.0.2 -p 23
+```
 
