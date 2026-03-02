@@ -38,3 +38,14 @@ Parameters:
 - `max-time` : to complete (will fail even if query is going on successfully)
 
 https://everything.curl.dev/usingcurl/timeouts.html
+
+## write 
+
+### write-out
+
+Output response code and time elapsed
+```
+--write-out "%{http_code} - %{time_total}\n"
+```
+
+[variables](https://curl.se/docs/manpage.html#-w)
