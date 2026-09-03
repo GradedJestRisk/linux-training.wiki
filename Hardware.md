@@ -97,8 +97,13 @@ sudo apt install ffmpeg
 List devices
 `v4l2-ctl --list-devices`
 
-You get, for each physical device, its aliases
+You get, for each physical device (here two), its aliases (here 9)
 ```
+Brio 100 (usb-0000:00:14.0-1.3.3):
+	/dev/video4
+	/dev/video5
+	/dev/media2
+
 HP 5MP Camera: HP 5MP Camera (usb-0000:00:14.0-5):
 	/dev/video0
 	/dev/video1
@@ -108,8 +113,7 @@ HP 5MP Camera: HP 5MP Camera (usb-0000:00:14.0-5):
 	/dev/media1
 ```
 
-
-Test camera
+Test camera by reading from it
 ```
 ffplay $DEV
 ffplay /dev/video0  
