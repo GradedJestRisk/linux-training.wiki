@@ -39,8 +39,9 @@ ________________________________________________________________________________
 
 ## PCI 
 
-`lspci`
+List with `lspci`
 
+You get
 ```
 // an embedded graphic card
 00:02.0 VGA compatible controller: Intel Corporation UHD Graphics 620 (rev 07)
@@ -49,11 +50,13 @@ ________________________________________________________________________________
 // an embedded ethernet controller
 00:1f.6 Ethernet controller: Intel Corporation Ethernet Connection (4) I219-V (rev 21)
 (..)
-`
+```
 
 ## USB
-`lsusb`
 
+List with `lsusb`
+
+You get
 ```
 Bus 004 Device 002: ID 2109:0817 VIA Labs, Inc. USB3.0 Hub             
 Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
@@ -72,7 +75,6 @@ Bus 001 Device 004: ID b58e:9e84 Blue Microphones Yeti Stereo Microphone
 // Masqueraded  Audio DAC (AudioEngine HD3)
 Bus 001 Device 016: ID 0a12:1243 Cambridge Silicon Radio, Ltd USB Receiver
 (..)
-
 ```
 
 Have a look at 
