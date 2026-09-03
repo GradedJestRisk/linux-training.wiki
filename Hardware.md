@@ -1,23 +1,24 @@
-=Overview =
-Pretty-print system overview : <code>inxi <CATEGORIES></code> 
+## System overview
+
+`inxi $CATEGORIES`
 
 Categories:
 * System : S
 * Machine: M
 
-<code>inxi -SM </code> 
-<pre>
+`inxi -SM` 
+```
 System:    Host: OCTO-TOPI Kernel: 5.9.6-050906-generic x86_64 bits: 64 Desktop: N/A Distro: Ubuntu 20.10 (Groovy Gorilla) 
 Machine:   Type: Laptop System: HP product: HP EliteBook 850 G5 v: N/A serial: <superuser/root required> 
            Mobo: HP model: 83B2 v: KBC Version 04.53.00 serial: <superuser/root required> UEFI: HP v: Q78 Ver. 01.03.00 
            date: 07/18/2018 
-</pre>
+```
 
-= Devices =
-List devices (internal & external) : <code>sudo lshw -short></code> 
-Lister Hardware
+## Devices
 
-<pre>
+List devices (internal & external) : `sudo lshw -short`
+
+```
 H/W path               Device           Class          Description
 ______________________________________________________________________________________________
                                         system         HP EliteBook 850 G5 (3JX18EA#ABF)
@@ -34,11 +35,13 @@ ________________________________________________________________________________
 (...)
 /0/100/14/0/1/4/2                       multimedia     Audioengine HD3
 (...)
-</pre>
+```
 
-= PCI only =
-<code>lspci</code>
-<pre>
+## PCI 
+
+`lspci`
+
+```
 // an embedded graphic card
 00:02.0 VGA compatible controller: Intel Corporation UHD Graphics 620 (rev 07)
 // an embedded audio card
@@ -46,12 +49,12 @@ ________________________________________________________________________________
 // an embedded ethernet controller
 00:1f.6 Ethernet controller: Intel Corporation Ethernet Connection (4) I219-V (rev 21)
 (..)
-</pre>
+`
 
-= USB only =
-<code>lsusb</code>
+## USB
+`lsusb`
 
-<pre>
+```
 Bus 004 Device 002: ID 2109:0817 VIA Labs, Inc. USB3.0 Hub             
 Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 (..)
@@ -69,13 +72,43 @@ Bus 001 Device 004: ID b58e:9e84 Blue Microphones Yeti Stereo Microphone
 // Masqueraded  Audio DAC (AudioEngine HD3)
 Bus 001 Device 016: ID 0a12:1243 Cambridge Silicon Radio, Ltd USB Receiver
 (..)
-</pre>
+
+```
 
 Have a look at 
-<pre>Bus 001 Device 016: ID 0a12:1243 Cambridge Silicon Radio, Ltd USB Receiver</pre>
+```
+Bus 001 Device 016: ID 0a12:1243 Cambridge Silicon Radio, Ltd USB Receiver
+```
 
-
-Its <code>0a12:1243</code> is made of
+Its `0a12:1243`> is made of
 * vendor ID (aka Manufacturer ID): <code> 0a12 </code>
 * product ID: <code> 1243 </code>
 
+## Webcam
+
+Install 
+```
+sudo apt install v4l-utils
+sudo apt install ffmpeg
+```
+
+List devices
+`v4l2-ctl --list-devices`
+
+You get, for each physical device, its aliases
+```
+HP 5MP Camera: HP 5MP Camera (usb-0000:00:14.0-5):
+	/dev/video0
+	/dev/video1
+	/dev/video2
+	/dev/video3
+	/dev/media0
+	/dev/media1
+```
+
+
+Test camera
+```
+ffplay $DEV
+ffplay /dev/video0  
+```
