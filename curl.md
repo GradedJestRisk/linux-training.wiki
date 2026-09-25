@@ -20,6 +20,28 @@ proxy = 1.2.3.4
 noproxy = .dev,localhost,127.0.0.1
 ```
 
+## Send a query
+
+[Reference](https://everything.curl.dev/http/method.html)
+
+Send a `PUT` request (when a `GET`, omit `--request`)
+```shell
+curl --request PUT "http://localhost:3001/rnipp/person" 
+```
+
+To get response code, add `--show-headers`.
+
+To send a JSON in payload, use `--data`.
+```
+curl \
+  --header "Content-Type: application/json" \
+  --request PUT \
+  --data '{"username":"xyz","password":"xyz"}' \
+  $URL
+```
+
+In [next version](https://everything.curl.dev/http/post/json.html#json), you will use `--json` to omit `--header` option.
+
 ## Failure
 
 `curl` tries any query just one time, but you can ask him to keep trying.
@@ -29,7 +51,7 @@ Parameters:
 - `retry-delay` : rest time between tries
 - `retry-max-time` : ceiling time
 
-https://everything.curl.dev/usingcurl/downloads/retry.html
+[Reference](https://everything.curl.dev/usingcurl/downloads/retry.html)
 
 >  most operations in curl have no time-out by default
 
@@ -39,7 +61,7 @@ Parameters:
 
 https://everything.curl.dev/usingcurl/timeouts.html
 
-## write 
+## write
 
 ### write-out
 
