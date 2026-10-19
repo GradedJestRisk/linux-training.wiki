@@ -195,20 +195,39 @@ http pie.dev/image/png > image.png
 
 ### siege
 
+Make performance test to API.
+
+Configuration file is 
+
 `$HOME/.siege/siege.conf`
 
+#### call a single URL
+
 Make:
-- calls to URL ``
-- using header `
-- --content-type="text
-- 10 clients at once
-- during a minute
-- 
+- calls to URL `http://localhost:9880`
+- using header `Cookie`
+- 10 clients at once `--concurrent`
+- during a minute `--time`
+
 ```shell
-siege --concurrent=10  --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" --time=60s 'http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=950590100194&quantiemeAnnee=&numeroDepartement=#selectTraceParPage'
+siege --concurrent=10  \
+      --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" \
+      --time=60s \ 
+      'http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=950590100194&quantiemeAnnee=&numeroDepartement=#selectTraceParPage'
 ```
 
-File
+If you want each client to perform the query several time, use `--reps` (repetitions)
+
+```shell
+siege --concurrent=10 \
+    --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" \ 
+    --reps=10 \
+    'http://localhost:9880/ptm-visualisation/resultats-recherche-avancee?dateDebut=2021-07-06&dateFin=2021-07-06&_afficherLesTracesDeTypeEcriture=on&afficherLesTracesDeTypeEcriture=true&_afficherLesTracesDeTypeLecture=on&identifiantRessource=950590100194&quantiemeAnnee=&numeroDepartement=&champRio=&champIdentiteAuteur=&action=modification-etatcivil&organisation=&codeAutorite=&nbTracesParPage=1'
+```
+
+#### call several URL
+
+Put the scenario to be called in a file
 ```text
 http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=1&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
 http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=2&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
@@ -223,23 +242,20 @@ http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRe
 http://localhost:9880/ptm-visualisation/resultats-recherche-simple?identifiantRessource=11&quantiemeAnnee=&numeroDepartement=#selectTraceParPage
 ```
 
+Then pass the file using `--file`
 ```shell
-siege --verbose --concurrent=1  --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" --reps=1 --file=url.txt
+siege \ 
+ --verbose \ 
+ --concurrent=1  \
+ --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" \ 
+ --reps=1 \ 
+ --file=url.txt
 ```
 
-```shell
-siege --concurrent=10  --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" --reps=10 --file=url.txt
-```
-
-Same but 10 request per client (`reps`)
-
-```shell
-siege --concurrent=10  --header="Cookie: JSESSIONID=BCFFBC2A27426D2D6CF9B5CE9DB7CCE2" --reps=10 'http://localhost:9880/ptm-visualisation/resultats-recherche-avancee?dateDebut=2021-07-06&dateFin=2021-07-06&_afficherLesTracesDeTypeEcriture=on&afficherLesTracesDeTypeEcriture=true&_afficherLesTracesDeTypeLecture=on&identifiantRessource=950590100194&quantiemeAnnee=&numeroDepartement=&champRio=&champIdentiteAuteur=&action=modification-etatcivil&organisation=&codeAutorite=&nbTracesParPage=1'
-```
+#### report
 
 Response time
 The average time it took to respond to each simulated user's requests.
-
 	
 Response time
 The average time it took to respond to each simulated user's requests.
@@ -249,6 +265,22 @@ Transaction rate
 The average number of transactions the server was able to handle
 per second, in a nutshell: it is the count of all transactions
 divided by elapsed time.
+
+### ab
+
+Apache bench
+
+```shell
+ab $OPTIONS $URL
+```
+
+$OPTIONS
+```text
+-n: The number of requests to send
+-t: A duration in seconds after which ab will stop sending requests
+-c: The number of concurrent requests to make
+```
+
 
 ## sniff local calls to outside 
 

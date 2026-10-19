@@ -29,7 +29,7 @@ jpegoptim --size=100k <FILE> --overwrite
 ```shell
 sudo apt install libheif-examples
 
-# single-file conversion
+# single-file-file conversion
 heif-convert $HEIC_FILENAME $JPEG_FILENAME
 
 # folder conversion
